@@ -1,0 +1,42 @@
+{
+  "code": "daggerthrow",
+  "class": "MolluscThrownDagger",
+  "tags": ["inanimate", "projectile"],
+  "hitboxSize": { "x": 0.125, "y": 0.125 },
+  "variantgroups": [
+    { "code": "metal", "states": ["copper", "tinbronze", "iron", "steel"] }
+  ],
+  "attributes": {
+    "isProjectile": true
+  },
+  "client": {
+    "renderer": "Shape",
+    "shape": { "base": "molluscweaponry:daggerthrow_full" },
+    "textures": {
+      "blade": { "base": "game:block/metal/ingot/{metal}" },
+      "leatherwrappedhandle": { "base": "game:block/leather/poor" }
+    },
+    "behaviors": [
+      {
+        "code": "passivephysics",
+        "groundDragFactor": 1,
+        "airDragFactor": 0.25,
+        "gravityFactor": 0.75
+      },
+      { "code": "interpolateposition" }
+    ]
+  },
+  "server": {
+    "behaviors": [
+      {
+        "code": "passivephysics",
+        "groundDragFactor": 1,
+        "airDragFactor": 0.25,
+        "gravityFactor": 0.75
+      },
+      { "code": "despawn", "minSeconds": 600 },
+      { "code": "entitystatetags" }
+    ]
+  },
+  "sounds": {}
+}

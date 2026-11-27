@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+*.zip
+
+# IDE / editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Claude Code personal settings
+.claude/settings.local.json

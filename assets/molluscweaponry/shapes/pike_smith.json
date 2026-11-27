@@ -1,0 +1,3078 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textureSizes": {
+    "tinbronze": [
+      16,
+      16
+    ],
+    "string": [
+      16,
+      16
+    ],
+    "handle": [
+      16,
+      16
+    ]
+  },
+  "textures": {
+    "tinbronze": "game:block/metal/ingot/tinbronze",
+    "string": "game:item/resource/string",
+    "handle": "game:item/tool/handle"
+  },
+  "elements": [
+    {
+      "name": "origin2",
+      "from": [
+        14,
+        0.5,
+        11.75
+      ],
+      "to": [
+        14,
+        0.5,
+        11.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        },
+        "east": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        },
+        "south": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        },
+        "west": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        },
+        "up": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        },
+        "down": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        }
+      },
+      "rotationOrigin": [
+        8,
+        0,
+        12
+      ],
+      "uv": [
+        0,
+        0
+      ],
+      "children": [
+        {
+          "name": "handle2",
+          "from": [
+            -8,
+            -0.5,
+            -0.5
+          ],
+          "to": [
+            8,
+            1,
+            1
+          ],
+          "faces": {
+            "north": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                5.5,
+                16,
+                7
+              ],
+              "enabled": false
+            },
+            "east": {
+              "texture": "#handle",
+              "uv": [
+                7,
+                0.5,
+                8.5,
+                2
+              ],
+              "enabled": false
+            },
+            "south": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                10.5,
+                16,
+                12
+              ],
+              "enabled": false
+            },
+            "west": {
+              "texture": "#handle",
+              "uv": [
+                14,
+                10,
+                15.5,
+                11.5
+              ],
+              "enabled": false
+            },
+            "up": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                4.5,
+                16,
+                6
+              ],
+              "enabled": false
+            },
+            "down": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                5,
+                16,
+                6.5
+              ],
+              "enabled": false
+            }
+          },
+          "rotationOrigin": [
+            -9.5,
+            -8,
+            0
+          ],
+          "uv": [
+            0,
+            0
+          ],
+          "children": [
+            {
+              "name": "SocketD",
+              "from": [
+                13.5,
+                -0.25,
+                -0.25
+              ],
+              "to": [
+                16.5,
+                0.25,
+                1.75
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#",
+                  "uv": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "enabled": false,
+                  "autoUv": false,
+                  "snapUV": false
+                },
+                "east": {
+                  "texture": "#",
+                  "uv": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "enabled": false,
+                  "autoUv": false,
+                  "snapUV": false
+                },
+                "south": {
+                  "texture": "#",
+                  "uv": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "enabled": false,
+                  "autoUv": false,
+                  "snapUV": false
+                },
+                "west": {
+                  "texture": "#tinbronze",
+                  "uv": [
+                    0,
+                    0,
+                    2,
+                    0.5
+                  ]
+                },
+                "up": {
+                  "texture": "#tinbronze",
+                  "uv": [
+                    0,
+                    0,
+                    3,
+                    2
+                  ]
+                },
+                "down": {
+                  "texture": "#tinbronze",
+                  "uv": [
+                    0,
+                    0,
+                    3,
+                    2
+                  ]
+                }
+              },
+              "rotationOrigin": [
+                13.5,
+                -0.25,
+                -0.25
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "name": "SocketU",
+                  "from": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "to": [
+                    3,
+                    2,
+                    2
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "east": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "south": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "west": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        0,
+                        0,
+                        2,
+                        0.5
+                      ]
+                    },
+                    "up": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        10,
+                        7,
+                        12,
+                        10
+                      ],
+                      "rotation": 90
+                    },
+                    "down": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        1.5,
+                        0.5,
+                        4.5,
+                        2.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "Fitting1",
+                      "from": [
+                        -15,
+                        0,
+                        0.5
+                      ],
+                      "to": [
+                        1,
+                        0.6000000238418579,
+                        1.5
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            16,
+                            0.5
+                          ]
+                        },
+                        "east": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            0.5
+                          ]
+                        },
+                        "south": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            16,
+                            0.5
+                          ]
+                        },
+                        "west": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            0.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            16,
+                            1
+                          ]
+                        },
+                        "down": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            16,
+                            1
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        -15,
+                        0,
+                        0.5
+                      ],
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "name": " Brace1",
+                          "from": [
+                            13,
+                            -1.5,
+                            -0.5
+                          ],
+                          "to": [
+                            14,
+                            0.5,
+                            1.5
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            13,
+                            -1.5,
+                            -0.5
+                          ],
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": " Brace2",
+                          "from": [
+                            11,
+                            -1.5,
+                            -0.5
+                          ],
+                          "to": [
+                            12,
+                            0.5,
+                            1.5
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            11,
+                            -1.5,
+                            -0.5
+                          ],
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": " Brace3",
+                          "from": [
+                            9,
+                            -1.5,
+                            -0.5
+                          ],
+                          "to": [
+                            10,
+                            0.5,
+                            1.5
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            9,
+                            -1.5,
+                            -0.5
+                          ],
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": " Brace4",
+                          "from": [
+                            7,
+                            -1.5,
+                            -0.5
+                          ],
+                          "to": [
+                            8,
+                            0.5,
+                            1.5
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            7,
+                            -1.5,
+                            -0.5
+                          ],
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": " Brace5",
+                          "from": [
+                            5,
+                            -1.5,
+                            -0.5
+                          ],
+                          "to": [
+                            6,
+                            0.5,
+                            1.5
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                2
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            5,
+                            -1.5,
+                            -0.5
+                          ],
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "Cube",
+                          "from": [
+                            5.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "to": [
+                            5.599999815225601,
+                            0.7000000476837158,
+                            0.9000000059604645
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            5.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "rotationY": 45,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "Cube1",
+                          "from": [
+                            7.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "to": [
+                            7.599999815225601,
+                            0.7000000476837158,
+                            0.9000000059604645
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            7.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "rotationY": 45,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "Cube2",
+                          "from": [
+                            9.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "to": [
+                            9.599999815225601,
+                            0.7000000476837158,
+                            0.9000000059604645
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            9.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "rotationY": 45,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "Cube3",
+                          "from": [
+                            11.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "to": [
+                            11.599999815225601,
+                            0.7000000476837158,
+                            0.9000000059604645
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            11.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "rotationY": 45,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "Cube4",
+                          "from": [
+                            13.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "to": [
+                            13.599999815225601,
+                            0.7000000476837158,
+                            0.9000000059604645
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            13.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "rotationY": 45,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "Cube5",
+                          "from": [
+                            15.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "to": [
+                            15.599999815225601,
+                            0.7000000476837158,
+                            0.9000000059604645
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "south": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            15.199999809265137,
+                            -1.7000000476837158,
+                            0.5
+                          ],
+                          "rotationY": 45,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Fitting2",
+                      "from": [
+                        -15,
+                        -1.600000023841858,
+                        0.5
+                      ],
+                      "to": [
+                        1,
+                        -1,
+                        1.5
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            16,
+                            0.5
+                          ]
+                        },
+                        "east": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            0.5
+                          ]
+                        },
+                        "south": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            16,
+                            0.5
+                          ]
+                        },
+                        "west": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            0.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            16,
+                            1
+                          ]
+                        },
+                        "down": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            16,
+                            1
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        -15,
+                        -1.600000023841858,
+                        0.5
+                      ],
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "SocketN",
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    3,
+                    2,
+                    0.5
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        0,
+                        0,
+                        3,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "south": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        0,
+                        0,
+                        3,
+                        2
+                      ],
+                      "windMode": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ]
+                    },
+                    "west": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "up": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "down": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    }
+                  },
+                  "rotationOrigin": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "SocketNface",
+                      "from": [
+                        0,
+                        0.5,
+                        0
+                      ],
+                      "to": [
+                        0,
+                        1.5,
+                        0.5
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            0.5,
+                            1
+                          ],
+                          "windMode": [
+                            -1,
+                            -1,
+                            -1,
+                            -1
+                          ]
+                        },
+                        "up": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "down": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        }
+                      },
+                      "rotationOrigin": [
+                        0,
+                        0.5,
+                        0
+                      ],
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "SocketN2",
+                  "from": [
+                    0,
+                    0,
+                    1.5
+                  ],
+                  "to": [
+                    3,
+                    2,
+                    2
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        0,
+                        0,
+                        3,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "south": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        12,
+                        5,
+                        15,
+                        7
+                      ],
+                      "windMode": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "rotation": 180
+                    },
+                    "west": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "up": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "down": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    }
+                  },
+                  "rotationOrigin": [
+                    0,
+                    0,
+                    1.5
+                  ],
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "SocketNface2",
+                      "from": [
+                        0,
+                        0.5,
+                        0
+                      ],
+                      "to": [
+                        0,
+                        1.5,
+                        0.5
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            0,
+                            0.5,
+                            1
+                          ],
+                          "windMode": [
+                            -1,
+                            -1,
+                            -1,
+                            -1
+                          ]
+                        },
+                        "up": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "down": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        }
+                      },
+                      "rotationOrigin": [
+                        0,
+                        0.5,
+                        0
+                      ],
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "end",
+                  "from": [
+                    2.5,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    3,
+                    2,
+                    2
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "east": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        4.5,
+                        2,
+                        6.5,
+                        4
+                      ]
+                    },
+                    "south": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "west": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        10.5,
+                        5,
+                        12.5,
+                        7
+                      ],
+                      "windMode": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ]
+                    },
+                    "up": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "down": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    }
+                  },
+                  "rotationOrigin": [
+                    2.5,
+                    0,
+                    0
+                  ],
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tang2",
+          "from": [
+            6,
+            0,
+            -0.25
+          ],
+          "to": [
+            9,
+            0.5,
+            0.75
+          ],
+          "faces": {
+            "north": {
+              "texture": "#tinbronze",
+              "uv": [
+                0.5,
+                8.5,
+                3.5,
+                9
+              ]
+            },
+            "east": {
+              "texture": "#tinbronze",
+              "uv": [
+                2,
+                5,
+                3,
+                5.5
+              ]
+            },
+            "south": {
+              "texture": "#tinbronze",
+              "uv": [
+                9.5,
+                5.5,
+                12.5,
+                6
+              ]
+            },
+            "west": {
+              "texture": "#tinbronze",
+              "uv": [
+                2,
+                6,
+                3,
+                6.5
+              ]
+            },
+            "up": {
+              "texture": "#tinbronze",
+              "uv": [
+                4.5,
+                9.5,
+                5.5,
+                12.5
+              ],
+              "rotation": 90
+            },
+            "down": {
+              "texture": "#tinbronze",
+              "uv": [
+                2.5,
+                10,
+                5.5,
+                11
+              ]
+            }
+          },
+          "rotationOrigin": [
+            6,
+            0.25,
+            0.25
+          ],
+          "rotationX": 90,
+          "uv": [
+            0,
+            0
+          ],
+          "children": [
+            {
+              "name": "Center2",
+              "from": [
+                3,
+                0,
+                0.25
+              ],
+              "to": [
+                10.599999904632568,
+                0.5,
+                0.75
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#tinbronze",
+                  "uv": [
+                    1.5,
+                    5,
+                    9,
+                    5.5
+                  ]
+                },
+                "east": {
+                  "texture": "#",
+                  "uv": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "enabled": false,
+                  "autoUv": false,
+                  "snapUV": false
+                },
+                "south": {
+                  "texture": "#tinbronze",
+                  "uv": [
+                    2.5,
+                    5.5,
+                    10,
+                    6
+                  ]
+                },
+                "west": {
+                  "texture": "#",
+                  "uv": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "enabled": false,
+                  "autoUv": false,
+                  "snapUV": false
+                },
+                "up": {
+                  "texture": "#tinbronze",
+                  "uv": [
+                    4.5,
+                    6,
+                    12,
+                    6.5
+                  ]
+                },
+                "down": {
+                  "texture": "#tinbronze",
+                  "uv": [
+                    4.5,
+                    3.5,
+                    12,
+                    4
+                  ],
+                  "rotation": 180
+                }
+              },
+              "rotationOrigin": [
+                3,
+                0,
+                0.25
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "name": "Point2",
+                  "from": [
+                    8,
+                    0,
+                    -0.25
+                  ],
+                  "to": [
+                    8.699999988079071,
+                    0.5,
+                    0.44999998807907104
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        13.5,
+                        1,
+                        14,
+                        1.5
+                      ]
+                    },
+                    "east": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        6,
+                        8,
+                        6.5,
+                        8.5
+                      ]
+                    },
+                    "south": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "west": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "up": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        8.5,
+                        2,
+                        9,
+                        2.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        12,
+                        13.5,
+                        12.5,
+                        14
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    8,
+                    -0.010000000000000009,
+                    -0.25
+                  ],
+                  "rotationY": -45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "BladeN5",
+                  "from": [
+                    -1,
+                    0.009999999776482582,
+                    -1
+                  ],
+                  "to": [
+                    8.100000381469727,
+                    0.48999999977648256,
+                    -0.5
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        1,
+                        7,
+                        10,
+                        7.5
+                      ]
+                    },
+                    "east": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        1,
+                        6.5,
+                        1.5,
+                        7
+                      ]
+                    },
+                    "south": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "west": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        6,
+                        1,
+                        6.5,
+                        1.5
+                      ]
+                    },
+                    "up": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        12,
+                        5.5,
+                        12.5,
+                        14.5
+                      ],
+                      "rotation": 270
+                    },
+                    "down": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        5,
+                        12,
+                        14,
+                        12.5
+                      ],
+                      "rotation": 180
+                    }
+                  },
+                  "rotationOrigin": [
+                    5,
+                    -2.2351742678949904e-10,
+                    -1.01
+                  ],
+                  "rotationY": -14,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "BladeN6",
+                      "from": [
+                        0,
+                        0,
+                        0.5
+                      ],
+                      "to": [
+                        8.199999809265137,
+                        0.48,
+                        1
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            1.5,
+                            10,
+                            2,
+                            10.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            4,
+                            5.5,
+                            4.5,
+                            13.5
+                          ],
+                          "rotation": 90
+                        },
+                        "down": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            4.5,
+                            12,
+                            12.5,
+                            12.5
+                          ],
+                          "rotation": 180
+                        }
+                      },
+                      "rotationOrigin": [
+                        0,
+                        -0.01,
+                        0.49
+                      ],
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "name": "BladeN7",
+                          "from": [
+                            0,
+                            0,
+                            0.5
+                          ],
+                          "to": [
+                            6,
+                            0.48,
+                            1
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "east": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "south": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "west": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                5.5,
+                                9.5,
+                                6,
+                                15.5
+                              ],
+                              "rotation": 90
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                3,
+                                10.5,
+                                9,
+                                11
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            0,
+                            -0.01,
+                            0.49
+                          ],
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "BladeN8",
+                          "from": [
+                            0,
+                            0.009999999776482582,
+                            -0.5
+                          ],
+                          "to": [
+                            1.600000023841858,
+                            0.46999999977648255,
+                            2.299999952316284
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "east": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "south": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                8.5,
+                                3,
+                                11,
+                                3.5
+                              ],
+                              "windMode": [
+                                -1,
+                                -1,
+                                -1,
+                                -1
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                4.5,
+                                4,
+                                7,
+                                5.5
+                              ],
+                              "rotation": 90
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                11.5,
+                                5,
+                                13,
+                                7.5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            0,
+                            -0.010000000223517436,
+                            -0.51
+                          ],
+                          "rotationY": -39,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "BladeN9",
+                          "from": [
+                            0,
+                            0,
+                            1
+                          ],
+                          "to": [
+                            4,
+                            0.48,
+                            1.699999988079071
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "east": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "south": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "west": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                5.5,
+                                9.5,
+                                6,
+                                13.5
+                              ],
+                              "rotation": 90
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                3,
+                                10.5,
+                                7,
+                                11
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            0,
+                            -0.01,
+                            0.99
+                          ],
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "BladeS5",
+                  "from": [
+                    -1,
+                    0.009999999776482582,
+                    1
+                  ],
+                  "to": [
+                    8.100000381469727,
+                    0.48999999977648256,
+                    1.5
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "east": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        8.5,
+                        1.5,
+                        9,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        4.5,
+                        8.5,
+                        13.5,
+                        9
+                      ],
+                      "windMode": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ]
+                    },
+                    "west": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        2.5,
+                        3.5,
+                        3,
+                        4
+                      ]
+                    },
+                    "up": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        5,
+                        8,
+                        14,
+                        8.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#tinbronze",
+                      "uv": [
+                        5.5,
+                        12,
+                        14.5,
+                        12.5
+                      ],
+                      "rotation": 180
+                    }
+                  },
+                  "rotationOrigin": [
+                    5,
+                    -2.2351742678949904e-10,
+                    1.49
+                  ],
+                  "rotationY": 14,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "BladeS6",
+                      "from": [
+                        0,
+                        0,
+                        -0.5
+                      ],
+                      "to": [
+                        8.199999809265137,
+                        0.48,
+                        0
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            2,
+                            10.5,
+                            2.5,
+                            11
+                          ]
+                        },
+                        "up": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            0,
+                            8,
+                            0.5,
+                            16
+                          ],
+                          "rotation": 90
+                        },
+                        "down": {
+                          "texture": "#tinbronze",
+                          "uv": [
+                            4,
+                            7.5,
+                            12,
+                            8
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0,
+                        -0.01,
+                        -0.51
+                      ],
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "name": "BladeS7",
+                          "from": [
+                            0,
+                            0,
+                            -0.5
+                          ],
+                          "to": [
+                            6,
+                            0.48,
+                            0
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "east": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "south": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "west": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0.5,
+                                0,
+                                1,
+                                6
+                              ],
+                              "rotation": 90
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                7,
+                                4.5,
+                                13,
+                                5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            0,
+                            -0.01,
+                            -0.51
+                          ],
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "BladeS8",
+                          "from": [
+                            -0.5231156349182129,
+                            0.01,
+                            -1.645993947982788
+                          ],
+                          "to": [
+                            1.076884388923645,
+                            0.47,
+                            1.154006004333496
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "east": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "south": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "west": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                13.5,
+                                8,
+                                16,
+                                8.5
+                              ],
+                              "windMode": [
+                                -1,
+                                -1,
+                                -1,
+                                -1
+                              ]
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                4.5,
+                                9,
+                                7,
+                                10.5
+                              ],
+                              "rotation": 270
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                5.5,
+                                11,
+                                7,
+                                13.5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            -0.5231156349182129,
+                            -0.01,
+                            0.3540060520172119
+                          ],
+                          "rotationY": 39,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "BladeS9",
+                          "from": [
+                            0,
+                            0,
+                            -1.2000000476837158
+                          ],
+                          "to": [
+                            4,
+                            0.48,
+                            -0.5000000596046448
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "east": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "south": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "west": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "up": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                0.5,
+                                0,
+                                1,
+                                4
+                              ],
+                              "rotation": 90
+                            },
+                            "down": {
+                              "texture": "#tinbronze",
+                              "uv": [
+                                8.5,
+                                4.5,
+                                12.5,
+                                5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            0,
+                            -0.01,
+                            -1.2100000476837158
+                          ],
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "animations": []
+}

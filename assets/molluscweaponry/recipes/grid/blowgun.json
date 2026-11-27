@@ -1,0 +1,42 @@
+[
+  {
+    "ingredientPattern": "T,S,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "T": {
+        "type": "item",
+        "code": "game:flaxtwine"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:blowgun",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "F,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "F": {
+        "type": "item",
+        "code": "game:feather"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:dart",
+      "quantity": 4
+    }
+  }
+]

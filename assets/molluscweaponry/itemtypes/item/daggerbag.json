@@ -1,0 +1,206 @@
+{
+  "code": "daggerbag",
+  "class": "MolluscDaggerBag",
+  "storageFlags": 128,
+  "behaviors": [
+    {
+      "name": "Wearable"
+    },
+    {
+      "name": "AnimationAuthoritative"
+    }
+  ],
+  "variantgroups": [
+    {
+      "code": "tier",
+      "states": [
+        "crude",
+        "basic",
+        "sturdy"
+      ]
+    }
+  ],
+  "maxstacksize": 1,
+  "durabilityByType": {
+    "*-crude": 150,
+    "*-basic": 300,
+    "*-sturdy": 600
+  },
+  "shapeByType": {
+    "*": {
+      "base": "molluscweaponry:bandolier_{tier}"
+    }
+  },
+  "texturesByType": {
+    "*-crude": {
+      "leather": {
+        "base": "game:item/resource/hide/raw-huge"
+      },
+      "seraph": {
+        "base": "game:block/transparent"
+      }
+    },
+    "*-basic": {
+      "leather": {
+        "base": "game:block/cloth/leather/normal"
+      },
+      "seraph": {
+        "base": "game:block/transparent"
+      }
+    },
+    "*-sturdy": {
+      "leather": {
+        "base": "game:block/leather/black"
+      },
+      "seraph": {
+        "base": "game:block/transparent"
+      }
+    }
+  },
+  "attributes": {
+    "clothescategory": "emblem",
+    "wearableAttachment": true,
+    "attachableToEntity": {
+      "categoryCode": "emblem",
+      "attachedShape": {
+        "base": "molluscweaponry:bandolier_worn"
+      }
+    }
+  },
+  "attributesByType": {
+    "*-crude": {
+      "capacity": 4,
+      "minChargeSeconds": 0.3,
+      "throwSpeedMul": 1.1,
+      "throwDispersion": 0.5,
+      "accepts": "molluscweaponry:daggerthrow-*",
+      "wearByMetal": {
+        "copper": 1,
+        "tinbronze": 2,
+        "iron": 3,
+        "steel": 4,
+        "damascus": 4,
+        "ferrouranium": 5,
+        "*": 1
+      }
+    },
+    "*-basic": {
+      "capacity": 6,
+      "minChargeSeconds": 0.25,
+      "throwSpeedMul": 1.2,
+      "throwDispersion": 0.35,
+      "accepts": "molluscweaponry:daggerthrow-*",
+      "wearByMetal": {
+        "copper": 1,
+        "tinbronze": 2,
+        "iron": 3,
+        "steel": 4,
+        "damascus": 4,
+        "ferrouranium": 5,
+        "*": 1
+      }
+    },
+    "*-sturdy": {
+      "capacity": 10,
+      "minChargeSeconds": 0.2,
+      "throwSpeedMul": 1.3,
+      "throwDispersion": 0.2,
+      "accepts": "molluscweaponry:daggerthrow-*",
+      "wearByMetal": {
+        "copper": 1,
+        "tinbronze": 2,
+        "iron": 3,
+        "steel": 4,
+        "damascus": 4,
+        "ferrouranium": 5,
+        "*": 1
+      }
+    }
+  },
+  "creativeinventory": {
+    "general": [
+      "*"
+    ],
+    "items": [
+      "*"
+    ],
+    "tools": [
+      "*"
+    ],
+    "clothing": [
+      "*"
+    ]
+  },
+  "guiTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -30,
+      "y": 135,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.1,
+      "z": 0.5
+    },
+    "scale": 1.6
+  },
+  "fpHandTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 30,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.1,
+      "z": 0.5
+    },
+    "scale": 1.6
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.8,
+      "y": -0.3,
+      "z": -0.6
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.1,
+      "z": 0.5
+    },
+    "scale": 0.6
+  },
+  "groundTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 2.5
+  }
+}

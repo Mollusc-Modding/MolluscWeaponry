@@ -1,0 +1,1068 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "leather": "game:block/cloth/leather/normal",
+    "blade": "game:block/metal/ingot/iron",
+    "leatherwrappedhandle": "game:block/leather/poor"
+  },
+  "elements": [
+    {
+      "name": "strapfront",
+      "from": [
+        -0.45,
+        -5.75,
+        2.3
+      ],
+      "to": [
+        -0.05,
+        6.75,
+        3.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            0.5,
+            12.5
+          ]
+        },
+        "south": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            0.5,
+            12.5
+          ]
+        },
+        "east": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            1.5,
+            12.5
+          ]
+        },
+        "west": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            1.5,
+            12.5
+          ]
+        },
+        "up": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            0.5,
+            1.5
+          ]
+        },
+        "down": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            0.5,
+            1.5
+          ]
+        }
+      },
+      "stepParentName": "UpperTorso",
+      "children": [
+        {
+          "name": "buckle",
+          "from": [
+            -0.2,
+            2,
+            -0.15
+          ],
+          "to": [
+            0.45,
+            2.7,
+            1.75
+          ],
+          "faces": {
+            "north": {
+              "texture": "#blade",
+              "uv": [
+                0,
+                0,
+                0.5,
+                0.5
+              ]
+            },
+            "south": {
+              "texture": "#blade",
+              "uv": [
+                0,
+                0,
+                0.5,
+                0.5
+              ]
+            },
+            "east": {
+              "texture": "#blade",
+              "uv": [
+                0,
+                0,
+                2,
+                0.5
+              ]
+            },
+            "west": {
+              "texture": "#blade",
+              "uv": [
+                0,
+                0,
+                2,
+                0.5
+              ]
+            },
+            "up": {
+              "texture": "#blade",
+              "uv": [
+                0,
+                0,
+                0.5,
+                2
+              ]
+            },
+            "down": {
+              "texture": "#blade",
+              "uv": [
+                0,
+                0,
+                0.5,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "name": "sheath1",
+          "from": [
+            -0.6,
+            4,
+            0.35
+          ],
+          "to": [
+            0,
+            6.6,
+            1.25
+          ],
+          "faces": {
+            "north": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                2.5
+              ]
+            },
+            "south": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                2.5
+              ]
+            },
+            "east": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                1,
+                2.5
+              ]
+            },
+            "west": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                1,
+                2.5
+              ]
+            },
+            "up": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                1
+              ]
+            },
+            "down": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                1
+              ]
+            }
+          },
+          "children": [
+            {
+              "name": "guard1",
+              "from": [
+                -0.05,
+                2.6,
+                -0.3
+              ],
+              "to": [
+                0.65,
+                2.9,
+                1.2
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "south": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "east": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    1.5,
+                    0.5
+                  ]
+                },
+                "west": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    1.5,
+                    0.5
+                  ]
+                },
+                "up": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1.5
+                  ]
+                },
+                "down": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1.5
+                  ]
+                }
+              }
+            },
+            {
+              "name": "grip1",
+              "from": [
+                0.1,
+                2.9,
+                0.2
+              ],
+              "to": [
+                0.5,
+                4,
+                0.7
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "south": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "east": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "west": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "up": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "down": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                }
+              }
+            },
+            {
+              "name": "pommel1",
+              "from": [
+                0,
+                4,
+                0.1
+              ],
+              "to": [
+                0.6,
+                4.4,
+                0.8
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "south": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "east": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "west": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "up": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "down": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "sheath2",
+          "from": [
+            -0.6,
+            6.4,
+            0.35
+          ],
+          "to": [
+            0,
+            9,
+            1.25
+          ],
+          "faces": {
+            "north": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                2.5
+              ]
+            },
+            "south": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                2.5
+              ]
+            },
+            "east": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                1,
+                2.5
+              ]
+            },
+            "west": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                1,
+                2.5
+              ]
+            },
+            "up": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                1
+              ]
+            },
+            "down": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                1
+              ]
+            }
+          },
+          "children": [
+            {
+              "name": "guard2",
+              "from": [
+                -0.05,
+                2.6,
+                -0.3
+              ],
+              "to": [
+                0.65,
+                2.9,
+                1.2
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "south": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "east": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    1.5,
+                    0.5
+                  ]
+                },
+                "west": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    1.5,
+                    0.5
+                  ]
+                },
+                "up": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1.5
+                  ]
+                },
+                "down": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1.5
+                  ]
+                }
+              }
+            },
+            {
+              "name": "grip2",
+              "from": [
+                0.1,
+                2.9,
+                0.2
+              ],
+              "to": [
+                0.5,
+                4,
+                0.7
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "south": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "east": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "west": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "up": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "down": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                }
+              }
+            },
+            {
+              "name": "pommel2",
+              "from": [
+                0,
+                4,
+                0.1
+              ],
+              "to": [
+                0.6,
+                4.4,
+                0.8
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "south": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "east": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "west": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "up": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "down": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "sheath3",
+          "from": [
+            -0.6,
+            8.8,
+            0.35
+          ],
+          "to": [
+            0,
+            11.4,
+            1.25
+          ],
+          "faces": {
+            "north": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                2.5
+              ]
+            },
+            "south": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                2.5
+              ]
+            },
+            "east": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                1,
+                2.5
+              ]
+            },
+            "west": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                1,
+                2.5
+              ]
+            },
+            "up": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                1
+              ]
+            },
+            "down": {
+              "texture": "#leather",
+              "uv": [
+                0,
+                0,
+                0.5,
+                1
+              ]
+            }
+          },
+          "children": [
+            {
+              "name": "guard3",
+              "from": [
+                -0.05,
+                2.6,
+                -0.3
+              ],
+              "to": [
+                0.65,
+                2.9,
+                1.2
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "south": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "east": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    1.5,
+                    0.5
+                  ]
+                },
+                "west": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    1.5,
+                    0.5
+                  ]
+                },
+                "up": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1.5
+                  ]
+                },
+                "down": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1.5
+                  ]
+                }
+              }
+            },
+            {
+              "name": "grip3",
+              "from": [
+                0.1,
+                2.9,
+                0.2
+              ],
+              "to": [
+                0.5,
+                4,
+                0.7
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "south": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "east": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "west": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    1
+                  ]
+                },
+                "up": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "down": {
+                  "texture": "#leatherwrappedhandle",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                }
+              }
+            },
+            {
+              "name": "pommel3",
+              "from": [
+                0,
+                4,
+                0.1
+              ],
+              "to": [
+                0.6,
+                4.4,
+                0.8
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "south": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "east": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "west": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "up": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                },
+                "down": {
+                  "texture": "#blade",
+                  "uv": [
+                    0,
+                    0,
+                    0.5,
+                    0.5
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "rotationOrigin": [
+        2.5,
+        0.5,
+        3.1
+      ],
+      "rotationX": 34
+    },
+    {
+      "name": "strapback",
+      "from": [
+        5.05,
+        -5.75,
+        2.3
+      ],
+      "to": [
+        5.45,
+        6.75,
+        3.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            0.5,
+            12.5
+          ]
+        },
+        "south": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            0.5,
+            12.5
+          ]
+        },
+        "east": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            1.5,
+            12.5
+          ]
+        },
+        "west": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            1.5,
+            12.5
+          ]
+        },
+        "up": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            0.5,
+            1.5
+          ]
+        },
+        "down": {
+          "texture": "#leather",
+          "uv": [
+            0,
+            0,
+            0.5,
+            1.5
+          ]
+        }
+      },
+      "stepParentName": "UpperTorso",
+      "rotationOrigin": [
+        2.5,
+        0.5,
+        3.1
+      ],
+      "rotationX": 34
+    }
+  ]
+}

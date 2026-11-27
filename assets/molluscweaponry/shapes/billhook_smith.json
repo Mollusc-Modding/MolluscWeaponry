@@ -1,0 +1,2505 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textureSizes": {
+    "metalblade": [
+      16,
+      16
+    ],
+    "handle": [
+      16,
+      16
+    ],
+    "string": [
+      16,
+      16
+    ]
+  },
+  "textures": {
+    "metalblade": "game:block/metal/ingot/iron",
+    "handle": "game:item/tool/handle",
+    "string": "game:item/resource/string"
+  },
+  "elements": [
+    {
+      "name": "origin3",
+      "from": [
+        14,
+        0.5,
+        7.75
+      ],
+      "to": [
+        14,
+        0.5,
+        7.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        },
+        "east": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        },
+        "south": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        },
+        "west": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        },
+        "up": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        },
+        "down": {
+          "texture": "#string",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.5
+          ],
+          "enabled": false
+        }
+      },
+      "rotationOrigin": [
+        8,
+        0,
+        8
+      ],
+      "uv": [
+        0,
+        0
+      ],
+      "children": [
+        {
+          "name": "Tang3",
+          "from": [
+            9,
+            0.1800000136520694,
+            0.12434575334191322
+          ],
+          "to": [
+            18,
+            0.5800000196125339,
+            1.7243457771837711
+          ],
+          "faces": {
+            "north": {
+              "texture": "#metalblade",
+              "uv": [
+                0.5,
+                8.5,
+                9.5,
+                9
+              ]
+            },
+            "east": {
+              "texture": "#metalblade",
+              "uv": [
+                2,
+                5,
+                3.5,
+                5.5
+              ]
+            },
+            "south": {
+              "texture": "#metalblade",
+              "uv": [
+                4,
+                7.5,
+                13,
+                8
+              ]
+            },
+            "west": {
+              "texture": "#metalblade",
+              "uv": [
+                2,
+                6,
+                3.5,
+                6.5
+              ]
+            },
+            "up": {
+              "texture": "#metalblade",
+              "uv": [
+                4,
+                0.5,
+                5.5,
+                9.5
+              ],
+              "rotation": 270
+            },
+            "down": {
+              "texture": "#metalblade",
+              "uv": [
+                9.5,
+                10.5,
+                18.5,
+                12
+              ]
+            }
+          },
+          "rotationOrigin": [
+            9,
+            0.4300000136520694,
+            0.6243457533419132
+          ],
+          "rotationX": -180,
+          "uv": [
+            0,
+            0
+          ],
+          "children": [
+            {
+              "name": "Center3",
+              "from": [
+                9,
+                0,
+                0.25
+              ],
+              "to": [
+                14,
+                0.4000000059604645,
+                1.5499999523162842
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    1.5,
+                    5,
+                    6.5,
+                    5.5
+                  ]
+                },
+                "east": {
+                  "texture": "#",
+                  "uv": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "enabled": false,
+                  "autoUv": false,
+                  "snapUV": false
+                },
+                "south": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    2.5,
+                    5.5,
+                    7.5,
+                    6
+                  ]
+                },
+                "west": {
+                  "texture": "#",
+                  "uv": [
+                    0,
+                    0,
+                    1,
+                    1
+                  ],
+                  "enabled": false,
+                  "autoUv": false,
+                  "snapUV": false
+                },
+                "up": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    10,
+                    1,
+                    11,
+                    6
+                  ],
+                  "rotation": 270
+                },
+                "down": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    4,
+                    4.5,
+                    9,
+                    5.5
+                  ],
+                  "rotation": 180
+                }
+              },
+              "rotationOrigin": [
+                9,
+                0,
+                0.25
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "name": "Point3",
+                  "from": [
+                    5,
+                    0.01,
+                    0
+                  ],
+                  "to": [
+                    5.899999976158142,
+                    0.3899999952316284,
+                    0.8999999761581421
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        9,
+                        7,
+                        9.5,
+                        7.5
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        9,
+                        6,
+                        9.5,
+                        6.5
+                      ]
+                    },
+                    "south": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "west": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "up": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        9.5,
+                        5.5,
+                        10,
+                        6
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        9.5,
+                        6,
+                        10,
+                        6.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    5,
+                    0,
+                    0
+                  ],
+                  "rotationY": -45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "BladeN9",
+                  "from": [
+                    -1,
+                    0.01,
+                    0
+                  ],
+                  "to": [
+                    5,
+                    0.3899999952316284,
+                    0.5
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        7,
+                        6,
+                        13,
+                        6.5
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        1,
+                        6.5,
+                        1.5,
+                        7
+                      ]
+                    },
+                    "south": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "west": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        6,
+                        1,
+                        6.5,
+                        1.5
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        9.5,
+                        2,
+                        10,
+                        8
+                      ],
+                      "rotation": 270
+                    },
+                    "down": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        3.5,
+                        8,
+                        9.5,
+                        8.5
+                      ],
+                      "rotation": 180
+                    }
+                  },
+                  "rotationOrigin": [
+                    5,
+                    0,
+                    -0.01
+                  ],
+                  "rotationY": -11,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "BladeN10",
+                      "from": [
+                        0,
+                        0,
+                        0.5
+                      ],
+                      "to": [
+                        3.5,
+                        0.3799999952316284,
+                        1
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#metalblade",
+                          "uv": [
+                            1.5,
+                            10,
+                            2,
+                            10.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metalblade",
+                          "uv": [
+                            10.5,
+                            1.5,
+                            11,
+                            5
+                          ],
+                          "rotation": 270
+                        },
+                        "down": {
+                          "texture": "#metalblade",
+                          "uv": [
+                            10.5,
+                            3.5,
+                            14,
+                            4
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0,
+                        -0.01,
+                        0.49
+                      ],
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "name": "BladeN12",
+                          "from": [
+                            0,
+                            0.01,
+                            -0.5
+                          ],
+                          "to": [
+                            1,
+                            0.37000001430511475,
+                            1.2000000476837158
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "east": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "south": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "west": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                8.5,
+                                3,
+                                10,
+                                3.5
+                              ],
+                              "windMode": [
+                                -1,
+                                -1,
+                                -1,
+                                -1
+                              ]
+                            },
+                            "up": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                3,
+                                6.5,
+                                4.5,
+                                7.5
+                              ],
+                              "rotation": 90
+                            },
+                            "down": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                3.5,
+                                7.5,
+                                4.5,
+                                9
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            0,
+                            -0.01,
+                            -0.51
+                          ],
+                          "rotationY": -39,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "origin",
+      "from": [
+        20,
+        0.7,
+        3.700000047683716
+      ],
+      "to": [
+        20,
+        0.7,
+        3.700000047683716
+      ],
+      "faces": {
+        "north": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "east": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "south": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "west": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "up": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "down": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        }
+      },
+      "rotationOrigin": [
+        20,
+        0,
+        4.000000047683716
+      ],
+      "uv": [
+        0,
+        0
+      ],
+      "children": [
+        {
+          "name": "segment 1",
+          "from": [
+            -4,
+            0.08,
+            1.2999999523162842
+          ],
+          "to": [
+            3,
+            0.48,
+            5.200000047683716
+          ],
+          "faces": {
+            "north": {
+              "texture": "#metalblade",
+              "uv": [
+                1.5,
+                10,
+                8.5,
+                10.5
+              ]
+            },
+            "east": {
+              "texture": "#metalblade",
+              "uv": [
+                8.5,
+                1,
+                12,
+                1.5
+              ]
+            },
+            "south": {
+              "texture": "#metalblade",
+              "uv": [
+                9,
+                8.5,
+                16,
+                9
+              ]
+            },
+            "west": {
+              "texture": "#metalblade",
+              "uv": [
+                0,
+                1.5,
+                3.5,
+                2
+              ]
+            },
+            "up": {
+              "texture": "#metalblade",
+              "uv": [
+                4.5,
+                11,
+                11.5,
+                14.5
+              ]
+            },
+            "down": {
+              "texture": "#metalblade",
+              "uv": [
+                1.5,
+                0.5,
+                8.5,
+                4
+              ]
+            }
+          },
+          "rotationOrigin": [
+            -3,
+            0.1,
+            2.799999952316284
+          ],
+          "uv": [
+            0,
+            0
+          ],
+          "children": [
+            {
+              "name": "segment 2",
+              "from": [
+                6.7,
+                0.05,
+                0
+              ],
+              "to": [
+                9.2,
+                0.35,
+                3.299999952316284
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    12.5,
+                    7.5,
+                    15,
+                    8
+                  ]
+                },
+                "east": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    8.5,
+                    14,
+                    11.5,
+                    14.5
+                  ]
+                },
+                "south": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    10,
+                    4,
+                    12.5,
+                    4.5
+                  ]
+                },
+                "west": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    5,
+                    13,
+                    8,
+                    13.5
+                  ]
+                },
+                "up": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    4.5,
+                    7,
+                    7,
+                    10
+                  ]
+                },
+                "down": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    7.5,
+                    11.5,
+                    10,
+                    14.5
+                  ]
+                }
+              },
+              "rotationOrigin": [
+                6.7,
+                0,
+                0
+              ],
+              "rotationY": 5,
+              "uv": [
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "name": "segment 3",
+                  "from": [
+                    1.9,
+                    0.02,
+                    0
+                  ],
+                  "to": [
+                    5.4,
+                    0.28,
+                    4.199999809265137
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        12,
+                        3.5,
+                        12.5
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        9.5,
+                        10.5,
+                        13.5,
+                        11
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0.5,
+                        6,
+                        4,
+                        6.5
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        1,
+                        2.5,
+                        5,
+                        3
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        7,
+                        7,
+                        10.5,
+                        11
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        1,
+                        3,
+                        4.5,
+                        7
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    1.9,
+                    0,
+                    0
+                  ],
+                  "rotationY": 10,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "segment 4",
+                      "from": [
+                        2.3,
+                        0.03,
+                        0.1
+                      ],
+                      "to": [
+                        4.8,
+                        0.23,
+                        3.1
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#metalblade",
+                          "uv": [
+                            1.5,
+                            7,
+                            4,
+                            7.5
+                          ]
+                        },
+                        "east": {
+                          "texture": "#metalblade",
+                          "uv": [
+                            7,
+                            1.5,
+                            10,
+                            2
+                          ]
+                        },
+                        "south": {
+                          "texture": "#metalblade",
+                          "uv": [
+                            6,
+                            13,
+                            8.5,
+                            13.5
+                          ]
+                        },
+                        "west": {
+                          "texture": "#metalblade",
+                          "uv": [
+                            1.5,
+                            3.5,
+                            4.5,
+                            4
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metalblade",
+                          "uv": [
+                            12,
+                            5,
+                            14.5,
+                            8
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metalblade",
+                          "uv": [
+                            10.5,
+                            5,
+                            13,
+                            8
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        2.3,
+                        0,
+                        0.1
+                      ],
+                      "rotationY": 15,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "name": "segment 5",
+                          "from": [
+                            1.6,
+                            0.02,
+                            0.2
+                          ],
+                          "to": [
+                            4.1,
+                            0.18,
+                            2.7
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                8,
+                                0.5,
+                                10.5,
+                                1
+                              ]
+                            },
+                            "east": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                11,
+                                14.5,
+                                13.5,
+                                15
+                              ]
+                            },
+                            "south": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                12,
+                                6,
+                                14.5,
+                                6.5
+                              ]
+                            },
+                            "west": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                9,
+                                11.5,
+                                11.5,
+                                12
+                              ]
+                            },
+                            "up": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                11,
+                                0.5,
+                                13.5,
+                                3
+                              ]
+                            },
+                            "down": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                9.5,
+                                3.5,
+                                12,
+                                6
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            1.6,
+                            0,
+                            0.2
+                          ],
+                          "rotationY": 15,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "name": "segment 6",
+                              "from": [
+                                1.9,
+                                0.02,
+                                0
+                              ],
+                              "to": [
+                                3.3,
+                                0.12,
+                                2
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    11.5,
+                                    15,
+                                    12.5,
+                                    15.5
+                                  ]
+                                },
+                                "east": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    3.5,
+                                    9,
+                                    5.5,
+                                    9.5
+                                  ]
+                                },
+                                "south": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    7,
+                                    2.5,
+                                    8,
+                                    3
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    8.5,
+                                    2,
+                                    10.5,
+                                    2.5
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    12.5,
+                                    9.5,
+                                    13.5,
+                                    11.5
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    14,
+                                    7,
+                                    15,
+                                    9
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                1.9,
+                                0,
+                                0
+                              ],
+                              "rotationY": 15,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "name": "segment 7taper",
+                                  "from": [
+                                    0.75,
+                                    0.02,
+                                    1
+                                  ],
+                                  "to": [
+                                    3.75,
+                                    0.08,
+                                    2
+                                  ],
+                                  "faces": {
+                                    "north": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        12.5,
+                                        10.5,
+                                        15.5,
+                                        11
+                                      ]
+                                    },
+                                    "east": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        0.5,
+                                        10.5,
+                                        1.5,
+                                        11
+                                      ]
+                                    },
+                                    "south": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        12.5,
+                                        5.5,
+                                        15.5,
+                                        6
+                                      ]
+                                    },
+                                    "west": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        10,
+                                        14,
+                                        11,
+                                        14.5
+                                      ]
+                                    },
+                                    "up": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        4.5,
+                                        10,
+                                        7.5,
+                                        11
+                                      ]
+                                    },
+                                    "down": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        10.5,
+                                        12.5,
+                                        13.5,
+                                        13.5
+                                      ]
+                                    }
+                                  },
+                                  "rotationOrigin": [
+                                    0.8,
+                                    -0.01,
+                                    1
+                                  ],
+                                  "rotationY": 34.5,
+                                  "uv": [
+                                    0,
+                                    0
+                                  ],
+                                  "children": []
+                                },
+                                {
+                                  "name": "segment 8taper",
+                                  "from": [
+                                    1.15,
+                                    0.03,
+                                    0.1
+                                  ],
+                                  "to": [
+                                    3.65,
+                                    0.07,
+                                    1.1
+                                  ],
+                                  "faces": {
+                                    "north": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        4.5,
+                                        10,
+                                        7,
+                                        10.5
+                                      ]
+                                    },
+                                    "east": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        4.5,
+                                        14.5,
+                                        5.5,
+                                        15
+                                      ]
+                                    },
+                                    "south": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        8,
+                                        7.5,
+                                        10.5,
+                                        8
+                                      ]
+                                    },
+                                    "west": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        12,
+                                        0.5,
+                                        13,
+                                        1
+                                      ]
+                                    },
+                                    "up": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        6,
+                                        15,
+                                        8.5,
+                                        16
+                                      ]
+                                    },
+                                    "down": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        9.5,
+                                        12,
+                                        12,
+                                        13
+                                      ]
+                                    }
+                                  },
+                                  "rotationOrigin": [
+                                    1.2,
+                                    0,
+                                    0.1
+                                  ],
+                                  "rotationY": 23,
+                                  "uv": [
+                                    0,
+                                    0
+                                  ],
+                                  "children": []
+                                },
+                                {
+                                  "name": "segment 7taper32",
+                                  "from": [
+                                    3.25,
+                                    0.02,
+                                    -0.6
+                                  ],
+                                  "to": [
+                                    4.25,
+                                    0.08,
+                                    0.1
+                                  ],
+                                  "faces": {
+                                    "north": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        14.5,
+                                        11.5,
+                                        15.5,
+                                        12
+                                      ]
+                                    },
+                                    "east": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        5,
+                                        4,
+                                        5.5,
+                                        4.5
+                                      ]
+                                    },
+                                    "south": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        11,
+                                        15,
+                                        12,
+                                        15.5
+                                      ]
+                                    },
+                                    "west": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        5,
+                                        13.5,
+                                        5.5,
+                                        14
+                                      ]
+                                    },
+                                    "up": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        11.5,
+                                        8,
+                                        12.5,
+                                        8.5
+                                      ]
+                                    },
+                                    "down": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        6,
+                                        15,
+                                        7,
+                                        15.5
+                                      ]
+                                    }
+                                  },
+                                  "rotationOrigin": [
+                                    3.3,
+                                    -0.01,
+                                    -0.6
+                                  ],
+                                  "rotationY": 42.5,
+                                  "uv": [
+                                    0,
+                                    0
+                                  ],
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "name": "segment 7",
+                          "from": [
+                            -6.945533514022827,
+                            0.020000074899105585,
+                            1.0567459017038345
+                          ],
+                          "to": [
+                            -4.445533514022827,
+                            0.18000007489910558,
+                            3.5567459017038345
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                8,
+                                0.5,
+                                10.5,
+                                1
+                              ]
+                            },
+                            "east": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                11,
+                                14.5,
+                                13.5,
+                                15
+                              ]
+                            },
+                            "south": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                12,
+                                6,
+                                14.5,
+                                6.5
+                              ]
+                            },
+                            "west": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                9,
+                                11.5,
+                                11.5,
+                                12
+                              ]
+                            },
+                            "up": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                11,
+                                0.5,
+                                13.5,
+                                3
+                              ]
+                            },
+                            "down": {
+                              "texture": "#metalblade",
+                              "uv": [
+                                9.5,
+                                3.5,
+                                12,
+                                6
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            -6.945533514022827,
+                            7.489910558433621e-8,
+                            1.0567459017038345
+                          ],
+                          "rotationX": -180,
+                          "rotationY": 120.5,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "name": "segment 7",
+                              "from": [
+                                1.9,
+                                0.02,
+                                0
+                              ],
+                              "to": [
+                                3.3,
+                                0.12,
+                                2
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    11.5,
+                                    15,
+                                    12.5,
+                                    15.5
+                                  ]
+                                },
+                                "east": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    3.5,
+                                    9,
+                                    5.5,
+                                    9.5
+                                  ]
+                                },
+                                "south": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    7,
+                                    2.5,
+                                    8,
+                                    3
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    8.5,
+                                    2,
+                                    10.5,
+                                    2.5
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    12.5,
+                                    9.5,
+                                    13.5,
+                                    11.5
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#metalblade",
+                                  "uv": [
+                                    14,
+                                    7,
+                                    15,
+                                    9
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                1.9,
+                                0,
+                                0
+                              ],
+                              "rotationY": 15,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "name": "segment 7taper1",
+                                  "from": [
+                                    0.75,
+                                    0.02,
+                                    1
+                                  ],
+                                  "to": [
+                                    3.75,
+                                    0.08,
+                                    2
+                                  ],
+                                  "faces": {
+                                    "north": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        12.5,
+                                        10.5,
+                                        15.5,
+                                        11
+                                      ]
+                                    },
+                                    "east": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        0.5,
+                                        10.5,
+                                        1.5,
+                                        11
+                                      ]
+                                    },
+                                    "south": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        12.5,
+                                        5.5,
+                                        15.5,
+                                        6
+                                      ]
+                                    },
+                                    "west": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        10,
+                                        14,
+                                        11,
+                                        14.5
+                                      ]
+                                    },
+                                    "up": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        4.5,
+                                        10,
+                                        7.5,
+                                        11
+                                      ]
+                                    },
+                                    "down": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        10.5,
+                                        12.5,
+                                        13.5,
+                                        13.5
+                                      ]
+                                    }
+                                  },
+                                  "rotationOrigin": [
+                                    0.8,
+                                    -0.01,
+                                    1
+                                  ],
+                                  "rotationY": 34.5,
+                                  "uv": [
+                                    0,
+                                    0
+                                  ],
+                                  "children": []
+                                },
+                                {
+                                  "name": "segment 8taper1",
+                                  "from": [
+                                    1.15,
+                                    0.03,
+                                    0.1
+                                  ],
+                                  "to": [
+                                    3.65,
+                                    0.07,
+                                    1.1
+                                  ],
+                                  "faces": {
+                                    "north": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        4.5,
+                                        10,
+                                        7,
+                                        10.5
+                                      ]
+                                    },
+                                    "east": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        4.5,
+                                        14.5,
+                                        5.5,
+                                        15
+                                      ]
+                                    },
+                                    "south": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        8,
+                                        7.5,
+                                        10.5,
+                                        8
+                                      ]
+                                    },
+                                    "west": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        12,
+                                        0.5,
+                                        13,
+                                        1
+                                      ]
+                                    },
+                                    "up": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        6,
+                                        15,
+                                        8.5,
+                                        16
+                                      ]
+                                    },
+                                    "down": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        9.5,
+                                        12,
+                                        12,
+                                        13
+                                      ]
+                                    }
+                                  },
+                                  "rotationOrigin": [
+                                    1.2,
+                                    0,
+                                    0.1
+                                  ],
+                                  "rotationY": 23,
+                                  "uv": [
+                                    0,
+                                    0
+                                  ],
+                                  "children": []
+                                },
+                                {
+                                  "name": "segment 7taper33",
+                                  "from": [
+                                    3.25,
+                                    0.02,
+                                    -0.6
+                                  ],
+                                  "to": [
+                                    4.25,
+                                    0.08,
+                                    0.1
+                                  ],
+                                  "faces": {
+                                    "north": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        14.5,
+                                        11.5,
+                                        15.5,
+                                        12
+                                      ]
+                                    },
+                                    "east": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        5,
+                                        4,
+                                        5.5,
+                                        4.5
+                                      ]
+                                    },
+                                    "south": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        11,
+                                        15,
+                                        12,
+                                        15.5
+                                      ]
+                                    },
+                                    "west": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        5,
+                                        13.5,
+                                        5.5,
+                                        14
+                                      ]
+                                    },
+                                    "up": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        11.5,
+                                        8,
+                                        12.5,
+                                        8.5
+                                      ]
+                                    },
+                                    "down": {
+                                      "texture": "#metalblade",
+                                      "uv": [
+                                        6,
+                                        15,
+                                        7,
+                                        15.5
+                                      ]
+                                    }
+                                  },
+                                  "rotationOrigin": [
+                                    3.3,
+                                    -0.01,
+                                    -0.6
+                                  ],
+                                  "rotationY": 42.5,
+                                  "uv": [
+                                    0,
+                                    0
+                                  ],
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Cube",
+              "from": [
+                -1.5,
+                -1,
+                2
+              ],
+              "to": [
+                10.5,
+                1,
+                4
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    12,
+                    2
+                  ]
+                },
+                "east": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    2,
+                    2
+                  ]
+                },
+                "south": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    12,
+                    2
+                  ]
+                },
+                "west": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    2,
+                    2
+                  ]
+                },
+                "up": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    12,
+                    2
+                  ]
+                },
+                "down": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    12,
+                    2
+                  ]
+                }
+              },
+              "rotationOrigin": [
+                -1.5,
+                -1,
+                2
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "children": []
+            },
+            {
+              "name": "Cube1",
+              "from": [
+                -13.5,
+                -0.8999999761581421,
+                2.5
+              ],
+              "to": [
+                -1.5,
+                0.8999999761581421,
+                3.600000023841858
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    12,
+                    1.5
+                  ]
+                },
+                "east": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    1,
+                    1.5
+                  ]
+                },
+                "south": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    12,
+                    1.5
+                  ]
+                },
+                "west": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    1,
+                    1.5
+                  ]
+                },
+                "up": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    12,
+                    1
+                  ]
+                },
+                "down": {
+                  "texture": "#metalblade",
+                  "uv": [
+                    0,
+                    0,
+                    12,
+                    1
+                  ]
+                }
+              },
+              "rotationOrigin": [
+                -13.5,
+                -0.8999999761581421,
+                2.5
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "name": "Cube (2)",
+                  "from": [
+                    0.30000001192092896,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "to": [
+                    0.800000011920929,
+                    2.099999949336052,
+                    1.050000011920929
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    0.30000001192092896,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Cube (2)1",
+                  "from": [
+                    2.299999952316284,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "to": [
+                    2.799999952316284,
+                    2.099999949336052,
+                    1.050000011920929
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    2.299999952316284,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Cube (2)2",
+                  "from": [
+                    4.300000190734863,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "to": [
+                    4.800000190734863,
+                    2.099999949336052,
+                    1.050000011920929
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    4.300000190734863,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Cube (2)3",
+                  "from": [
+                    6.300000190734863,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "to": [
+                    6.800000190734863,
+                    2.099999949336052,
+                    1.050000011920929
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    6.300000190734863,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Cube (2)4",
+                  "from": [
+                    8.300000190734863,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "to": [
+                    8.800000190734863,
+                    2.099999949336052,
+                    1.050000011920929
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    8.300000190734863,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Cube (2)5",
+                  "from": [
+                    10.300000190734863,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "to": [
+                    10.800000190734863,
+                    2.099999949336052,
+                    1.050000011920929
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metalblade",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    10.300000190734863,
+                    -0.20000000298023224,
+                    0.550000011920929
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "animations": []
+}

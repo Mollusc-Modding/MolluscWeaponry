@@ -1,0 +1,1014 @@
+[
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-bardiche-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:bardiche-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-bardiche-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:bardiche-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-claymore-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:claymore-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-claymore-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:claymore-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-glaive-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:glaive-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-glaive-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:glaive-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-greatfalx-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:greatfalx-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-greatfalx-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:greatfalx-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-shamshir-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:shamshir-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-shamshir-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:shamshir-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-spatha-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:spatha-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-spatha-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:spatha-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-warcleaver-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:warcleaver-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-warcleaver-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:warcleaver-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-warhammer-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:warhammer-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-warhammer-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:warhammer-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-zweihnder-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:zweihnder-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-zweihnder-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:zweihnder-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-khopesh-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:khopesh-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-khopesh-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:khopesh-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,L",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-daggerthrow-*",
+        "name": "metal"
+      },
+      "L": {
+        "type": "item",
+        "code": "game:leather-*"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:daggerthrow-{metal}",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-armingsword-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:armingsword-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-armingsword-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:armingsword-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-bastardsword-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:bastardsword-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-bastardsword-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:bastardsword-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-falcata-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:falcata-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-falcata-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:falcata-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-daneaxe-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:daneaxe-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-daneaxe-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:daneaxe-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-halberd-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:halberd-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-halberd-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:halberd-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-pike-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:pike-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-pike-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:pike-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-poleaxe-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:poleaxe-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-poleaxe-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:poleaxe-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-shishpar-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:shishpar-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-shishpar-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:shishpar-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,S",
+    "width": 1,
+    "height": 2,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-billhook-*",
+        "name": "metal"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:billhook-{metal}-wood",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  },
+  {
+    "ingredientPattern": "H,P,S",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "code": "molluscweaponry:weaponhead-billhook-*",
+        "name": "metal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-iron"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "molluscweaponry:billhook-{metal}-reinforced",
+      "quantity": 1,
+      "recipeAttributes": {
+        "applyquenchablebuffs": true
+      }
+    }
+  }
+]

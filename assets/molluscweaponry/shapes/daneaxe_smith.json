@@ -1,0 +1,2264 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textureSizes": {
+    "handle": [
+      16,
+      16
+    ],
+    "blade": [
+      16,
+      16
+    ],
+    "leatherbinds": [
+      16,
+      16
+    ]
+  },
+  "textures": {
+    "handle": "game:block/wood/debarked/oak",
+    "blade": "game:block/metal/ingot/iron",
+    "leatherbinds": "game:block/cloth/leather/normal"
+  },
+  "elements": [
+    {
+      "name": "origin",
+      "from": [
+        17,
+        0,
+        6
+      ],
+      "to": [
+        17,
+        0,
+        6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "east": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "south": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "west": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "up": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "down": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        }
+      },
+      "rotationOrigin": [
+        17,
+        0,
+        6
+      ],
+      "uv": [
+        0,
+        0
+      ],
+      "children": [
+        {
+          "name": "Handle1",
+          "from": [
+            -10,
+            -0.75,
+            -0.75
+          ],
+          "to": [
+            6,
+            0.75,
+            0.75
+          ],
+          "faces": {
+            "north": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                1.5,
+                16,
+                3
+              ],
+              "enabled": false
+            },
+            "east": {
+              "texture": "#handle",
+              "uv": [
+                9,
+                10.5,
+                10.5,
+                12
+              ],
+              "enabled": false
+            },
+            "south": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                9.5,
+                16,
+                11
+              ],
+              "enabled": false
+            },
+            "west": {
+              "texture": "#",
+              "uv": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "enabled": false,
+              "autoUv": false,
+              "snapUV": false
+            },
+            "up": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                1.5,
+                16,
+                3
+              ],
+              "enabled": false
+            },
+            "down": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                8,
+                16,
+                9.5
+              ],
+              "enabled": false
+            }
+          },
+          "rotationOrigin": [
+            -2,
+            0,
+            0
+          ],
+          "rotationY": -180,
+          "uv": [
+            0,
+            0
+          ],
+          "children": [
+            {
+              "name": "socket",
+              "from": [
+                -3.5,
+                -0.2,
+                -0.2
+              ],
+              "to": [
+                -0.5,
+                1.7,
+                1.7
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#blade",
+                  "uv": [
+                    12,
+                    14,
+                    15,
+                    15.5
+                  ]
+                },
+                "east": {
+                  "texture": "#blade",
+                  "uv": [
+                    11.5,
+                    10,
+                    13,
+                    11.5
+                  ]
+                },
+                "south": {
+                  "texture": "#blade",
+                  "uv": [
+                    12.5,
+                    11,
+                    15.5,
+                    12.5
+                  ]
+                },
+                "west": {
+                  "texture": "#blade",
+                  "uv": [
+                    7.5,
+                    9.5,
+                    9,
+                    11
+                  ]
+                },
+                "up": {
+                  "texture": "#blade",
+                  "uv": [
+                    7,
+                    13.5,
+                    10,
+                    15
+                  ]
+                },
+                "down": {
+                  "texture": "#blade",
+                  "uv": [
+                    11,
+                    8.5,
+                    14,
+                    10
+                  ]
+                }
+              },
+              "rotationOrigin": [
+                -3.5,
+                0.8,
+                0.8
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "name": "bladeneck",
+                  "from": [
+                    0.2,
+                    0.6000000238418579,
+                    1.9
+                  ],
+                  "to": [
+                    2.7,
+                    1.100000023841858,
+                    5.4
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "east": {
+                      "texture": "#blade",
+                      "uv": [
+                        10,
+                        5.5,
+                        13.5,
+                        6
+                      ]
+                    },
+                    "south": {
+                      "texture": "#blade",
+                      "uv": [
+                        0.5,
+                        4,
+                        3,
+                        4.5
+                      ]
+                    },
+                    "west": {
+                      "texture": "#blade",
+                      "uv": [
+                        10,
+                        2,
+                        13.5,
+                        2.5
+                      ]
+                    },
+                    "up": {
+                      "texture": "#blade",
+                      "uv": [
+                        5,
+                        2,
+                        7.5,
+                        5.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#blade",
+                      "uv": [
+                        4.5,
+                        7,
+                        7,
+                        10.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    0.2,
+                    0.900000023841858,
+                    1.9
+                  ],
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "blademid",
+                      "from": [
+                        -0.5,
+                        0.20999999344348907,
+                        2
+                      ],
+                      "to": [
+                        3,
+                        0.40699999034404755,
+                        4.950000047683716
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#blade",
+                          "uv": [
+                            11.5,
+                            5,
+                            15,
+                            5.5
+                          ]
+                        },
+                        "east": {
+                          "texture": "#blade",
+                          "uv": [
+                            2.5,
+                            14.5,
+                            5,
+                            15
+                          ]
+                        },
+                        "south": {
+                          "texture": "#blade",
+                          "uv": [
+                            4,
+                            5.5,
+                            7.5,
+                            6
+                          ]
+                        },
+                        "west": {
+                          "texture": "#blade",
+                          "uv": [
+                            10.5,
+                            3,
+                            13,
+                            3.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#blade",
+                          "uv": [
+                            10,
+                            5.5,
+                            13.5,
+                            8
+                          ]
+                        },
+                        "down": {
+                          "texture": "#blade",
+                          "uv": [
+                            9,
+                            9.5,
+                            12.5,
+                            12
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0,
+                        0.30999999344348905,
+                        2
+                      ],
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "name": "bladehorn1",
+                          "from": [
+                            -0.20000000298023224,
+                            -0.004999999888241291,
+                            -1.7999999523162842
+                          ],
+                          "to": [
+                            0.6999999731779099,
+                            0.20499999355524778,
+                            4.500000238418579
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#blade",
+                              "uv": [
+                                14,
+                                1.5,
+                                14.5,
+                                2
+                              ]
+                            },
+                            "east": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "south": {
+                              "texture": "#blade",
+                              "uv": [
+                                0.5,
+                                0.5,
+                                1,
+                                1
+                              ]
+                            },
+                            "west": {
+                              "texture": "#blade",
+                              "uv": [
+                                9,
+                                4.5,
+                                15,
+                                5
+                              ]
+                            },
+                            "up": {
+                              "texture": "#blade",
+                              "uv": [
+                                14.5,
+                                7.5,
+                                15,
+                                13.5
+                              ]
+                            },
+                            "down": {
+                              "texture": "#blade",
+                              "uv": [
+                                6,
+                                8,
+                                6.5,
+                                14
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            0.29999999701976776,
+                            0.09500000011175871,
+                            0.20000004768371582
+                          ],
+                          "rotationY": -14,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "name": "bladehorn2",
+                              "from": [
+                                -0.5,
+                                0.05000000074505806,
+                                3.5999999046325684
+                              ],
+                              "to": [
+                                0.7999999523162842,
+                                0.15000000223517418,
+                                6.099999904632568
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "east": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "south": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    7,
+                                    2,
+                                    8,
+                                    2.5
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    3,
+                                    12,
+                                    5.5,
+                                    12.5
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    11,
+                                    8.5,
+                                    12,
+                                    11
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    14.5,
+                                    9,
+                                    15.5,
+                                    11.5
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                0,
+                                0.15000000074505807,
+                                4.599999904632568
+                              ],
+                              "rotationY": -27,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": []
+                            },
+                            {
+                              "name": "bladehorn4",
+                              "from": [
+                                1.6732210963964462,
+                                -0.00009323090898760711,
+                                4.196593865786279
+                              ],
+                              "to": [
+                                3.4732210487127304,
+                                0.19990677207124463,
+                                5.796593889628137
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "east": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "south": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    7,
+                                    2,
+                                    8.5,
+                                    2.5
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    3,
+                                    12,
+                                    4.5,
+                                    12.5
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    10,
+                                    7,
+                                    11.5,
+                                    8.5
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    11,
+                                    5.5,
+                                    12.5,
+                                    7
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                2.1732210963964462,
+                                0.09990676909101248,
+                                5.196593865786279
+                              ],
+                              "rotationX": -0.10000000149011612,
+                              "rotationZ": -180,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": []
+                            },
+                            {
+                              "name": "bladehorn5",
+                              "from": [
+                                2.821729457937181,
+                                0.00011911875481018797,
+                                3.918249825015664
+                              ],
+                              "to": [
+                                4.721729434095323,
+                                0.20011912173504243,
+                                5.668249825015664
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "east": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "south": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    7,
+                                    2,
+                                    8.5,
+                                    2.5
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    3,
+                                    12,
+                                    4.5,
+                                    12.5
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    9.5,
+                                    8,
+                                    11,
+                                    9.5
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    14.5,
+                                    12,
+                                    16,
+                                    13.5
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                3.321729457937181,
+                                0.10011911875481028,
+                                4.918249825015664
+                              ],
+                              "rotationX": -0.10000000149011612,
+                              "rotationY": 26.600000381469727,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "name": "bladehorn3",
+                                  "from": [
+                                    1.4605848789215088,
+                                    0.011082381010055542,
+                                    -4.243399620056152
+                                  ],
+                                  "to": [
+                                    2.16058486700058,
+                                    0.21108238101005555,
+                                    1.726600170135498
+                                  ],
+                                  "faces": {
+                                    "north": {
+                                      "texture": "#blade",
+                                      "uv": [
+                                        14,
+                                        1.5,
+                                        14.5,
+                                        2
+                                      ]
+                                    },
+                                    "east": {
+                                      "texture": "#",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        1,
+                                        1
+                                      ],
+                                      "enabled": false,
+                                      "autoUv": false,
+                                      "snapUV": false
+                                    },
+                                    "south": {
+                                      "texture": "#blade",
+                                      "uv": [
+                                        0.5,
+                                        0.5,
+                                        1,
+                                        1
+                                      ]
+                                    },
+                                    "west": {
+                                      "texture": "#blade",
+                                      "uv": [
+                                        9,
+                                        4.5,
+                                        14.5,
+                                        5
+                                      ]
+                                    },
+                                    "up": {
+                                      "texture": "#blade",
+                                      "uv": [
+                                        14.5,
+                                        7.5,
+                                        15,
+                                        13
+                                      ]
+                                    },
+                                    "down": {
+                                      "texture": "#blade",
+                                      "uv": [
+                                        3.5,
+                                        6.5,
+                                        4,
+                                        12
+                                      ]
+                                    }
+                                  },
+                                  "rotationOrigin": [
+                                    1.9605848789215088,
+                                    0.11108256131410599,
+                                    -2.2433998584747314
+                                  ],
+                                  "rotationX": 0.08831103891134262,
+                                  "rotationZ": 179.94525146484375,
+                                  "uv": [
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "name": "bladehorn3",
+                                      "from": [
+                                        -0.1747517455369234,
+                                        0.05000000074505806,
+                                        3.8901367727667093
+                                      ],
+                                      "to": [
+                                        0.8252482544630766,
+                                        0.15000000223517418,
+                                        5.890136772766709
+                                      ],
+                                      "faces": {
+                                        "north": {
+                                          "texture": "#",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            1,
+                                            1
+                                          ],
+                                          "enabled": false,
+                                          "autoUv": false,
+                                          "snapUV": false
+                                        },
+                                        "east": {
+                                          "texture": "#",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            1,
+                                            1
+                                          ],
+                                          "enabled": false,
+                                          "autoUv": false,
+                                          "snapUV": false
+                                        },
+                                        "south": {
+                                          "texture": "#blade",
+                                          "uv": [
+                                            7,
+                                            2,
+                                            8,
+                                            2.5
+                                          ]
+                                        },
+                                        "west": {
+                                          "texture": "#blade",
+                                          "uv": [
+                                            3,
+                                            12,
+                                            5,
+                                            12.5
+                                          ]
+                                        },
+                                        "up": {
+                                          "texture": "#blade",
+                                          "uv": [
+                                            11,
+                                            8.5,
+                                            12,
+                                            10.5
+                                          ]
+                                        },
+                                        "down": {
+                                          "texture": "#blade",
+                                          "uv": [
+                                            14.5,
+                                            9,
+                                            15.5,
+                                            11
+                                          ]
+                                        }
+                                      },
+                                      "rotationOrigin": [
+                                        0.3252482544630766,
+                                        0.15000000074505807,
+                                        4.890136772766709
+                                      ],
+                                      "rotationY": -42,
+                                      "uv": [
+                                        0,
+                                        0
+                                      ],
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "bladehorn6",
+                              "from": [
+                                0.7790572131052613,
+                                0.0010000000474974513,
+                                4.7201307117938995
+                              ],
+                              "to": [
+                                3.0790571654215455,
+                                0.2010000030277297,
+                                6.2201307117938995
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "east": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "south": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    7,
+                                    2,
+                                    9,
+                                    2.5
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    3,
+                                    12,
+                                    4.5,
+                                    12.5
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    11,
+                                    6.5,
+                                    13,
+                                    8
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#blade",
+                                  "uv": [
+                                    9.5,
+                                    7.5,
+                                    11.5,
+                                    9
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                1.2790572131052613,
+                                0.10100000004749746,
+                                5.7201307117938995
+                              ],
+                              "rotationY": 11.5,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Cube",
+                          "from": [
+                            1.5,
+                            0,
+                            2.8957731015980244
+                          ],
+                          "to": [
+                            2,
+                            0.20000000298023224,
+                            4.555773068219423
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#blade",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            },
+                            "east": {
+                              "texture": "#blade",
+                              "uv": [
+                                0,
+                                0,
+                                1.5,
+                                0.5
+                              ]
+                            },
+                            "south": {
+                              "texture": "#blade",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                0.5
+                              ]
+                            },
+                            "west": {
+                              "texture": "#blade",
+                              "uv": [
+                                0,
+                                0,
+                                1.5,
+                                0.5
+                              ]
+                            },
+                            "up": {
+                              "texture": "#blade",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                1.5
+                              ]
+                            },
+                            "down": {
+                              "texture": "#blade",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                1.5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            1.5,
+                            0,
+                            2.8957731015980244
+                          ],
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "ropedecopration",
+                  "from": [
+                    4,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    4.300000011920929,
+                    1.899999976158142,
+                    2.0999999046325684
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#leatherbinds",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        1.5
+                      ]
+                    },
+                    "east": {
+                      "texture": "#leatherbinds",
+                      "uv": [
+                        0,
+                        0,
+                        2,
+                        1.5
+                      ]
+                    },
+                    "south": {
+                      "texture": "#leatherbinds",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        1.5
+                      ]
+                    },
+                    "west": {
+                      "texture": "#leatherbinds",
+                      "uv": [
+                        0,
+                        0,
+                        2,
+                        1.5
+                      ]
+                    },
+                    "up": {
+                      "texture": "#leatherbinds",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "down": {
+                      "texture": "#leatherbinds",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    4,
+                    0,
+                    0
+                  ],
+                  "rotationY": 22.5,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "ropedecopration1",
+                      "from": [
+                        0.800000011920929,
+                        0.05000000074505806,
+                        0.30000001192092896
+                      ],
+                      "to": [
+                        1.100000023841858,
+                        1.8499999530613422,
+                        2.3999999165534973
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            0.5,
+                            1.5
+                          ]
+                        },
+                        "east": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            2,
+                            1.5
+                          ]
+                        },
+                        "south": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            0.5,
+                            1.5
+                          ]
+                        },
+                        "west": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            2,
+                            1.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            0.5,
+                            2
+                          ]
+                        },
+                        "down": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            0.5,
+                            2
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0.7999998834858246,
+                        0.05000000074505806,
+                        0.3000000111192094
+                      ],
+                      "rotationY": -45,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    },
+                    {
+                      "name": "ropedecopration2",
+                      "from": [
+                        0.9238796234130859,
+                        -1.4901161193847656e-8,
+                        0.38268324732780457
+                      ],
+                      "to": [
+                        1.223879635334015,
+                        1.899999961256981,
+                        2.482683151960373
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            0.5,
+                            1.5
+                          ]
+                        },
+                        "east": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            2,
+                            1.5
+                          ]
+                        },
+                        "south": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            0.5,
+                            1.5
+                          ]
+                        },
+                        "west": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            2,
+                            1.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            0.5,
+                            2
+                          ]
+                        },
+                        "down": {
+                          "texture": "#leatherbinds",
+                          "uv": [
+                            0,
+                            0,
+                            0.5,
+                            2
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0.9238794445991516,
+                        -1.4901161193847656e-8,
+                        0.38268324732780457
+                      ],
+                      "rotationY": -2.70667840140959e-7,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "name": "ropedecopration2",
+                          "from": [
+                            0.800000011920929,
+                            0.05000000074505806,
+                            0.30000001192092896
+                          ],
+                          "to": [
+                            1.100000023841858,
+                            1.8499999530613422,
+                            2.3999999165534973
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                1.5
+                              ]
+                            },
+                            "east": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                1.5
+                              ]
+                            },
+                            "south": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                1.5
+                              ]
+                            },
+                            "west": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                1.5
+                              ]
+                            },
+                            "up": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "down": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            0.7999998834858246,
+                            0.05000000074505806,
+                            0.3000000111192094
+                          ],
+                          "rotationY": -45,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": []
+                        },
+                        {
+                          "name": "ropedecopration3",
+                          "from": [
+                            0.9238777160644531,
+                            -1.4901161193847656e-8,
+                            0.3826829493045807
+                          ],
+                          "to": [
+                            1.223877727985382,
+                            1.899999961256981,
+                            2.482682853937149
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                1.5
+                              ]
+                            },
+                            "east": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                1.5
+                              ]
+                            },
+                            "south": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                1.5
+                              ]
+                            },
+                            "west": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                2,
+                                1.5
+                              ]
+                            },
+                            "up": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            },
+                            "down": {
+                              "texture": "#leatherbinds",
+                              "uv": [
+                                0,
+                                0,
+                                0.5,
+                                2
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            0.9238777160644531,
+                            -1.4901161193847656e-8,
+                            0.3826829493045807
+                          ],
+                          "rotationY": -2.70667840140959e-7,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "name": "ropedecopration3",
+                              "from": [
+                                0.800000011920929,
+                                0.05000000074505806,
+                                0.30000001192092896
+                              ],
+                              "to": [
+                                1.100000023841858,
+                                1.8499999530613422,
+                                2.3999999165534973
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    0.5,
+                                    1.5
+                                  ]
+                                },
+                                "east": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    2,
+                                    1.5
+                                  ]
+                                },
+                                "south": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    0.5,
+                                    1.5
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    2,
+                                    1.5
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    0.5,
+                                    2
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    0.5,
+                                    2
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                0.7999998834858246,
+                                0.05000000074505806,
+                                0.3000000111192094
+                              ],
+                              "rotationY": -45,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": []
+                            },
+                            {
+                              "name": "ropedecopration4",
+                              "from": [
+                                0.9238805770874023,
+                                -1.4901161193847656e-8,
+                                0.3826846778392792
+                              ],
+                              "to": [
+                                1.2238805890083313,
+                                1.899999961256981,
+                                2.4826845824718475
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    0.5,
+                                    1.5
+                                  ]
+                                },
+                                "east": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    2,
+                                    1.5
+                                  ]
+                                },
+                                "south": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    0.5,
+                                    1.5
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    2,
+                                    1.5
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    0.5,
+                                    2
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#leatherbinds",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    0.5,
+                                    2
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                0.9238805174827576,
+                                -1.4901161193847656e-8,
+                                0.3826846778392792
+                              ],
+                              "rotationY": -2.70667840140959e-7,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "name": "ropedecopration4",
+                                  "from": [
+                                    0.800000011920929,
+                                    0.05000000074505806,
+                                    0.30000001192092896
+                                  ],
+                                  "to": [
+                                    1.100000023841858,
+                                    1.8499999530613422,
+                                    2.3999999165534973
+                                  ],
+                                  "faces": {
+                                    "north": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        0.5,
+                                        1.5
+                                      ]
+                                    },
+                                    "east": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        2,
+                                        1.5
+                                      ]
+                                    },
+                                    "south": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        0.5,
+                                        1.5
+                                      ]
+                                    },
+                                    "west": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        2,
+                                        1.5
+                                      ]
+                                    },
+                                    "up": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        0.5,
+                                        2
+                                      ]
+                                    },
+                                    "down": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        0.5,
+                                        2
+                                      ]
+                                    }
+                                  },
+                                  "rotationOrigin": [
+                                    0.7999998834858246,
+                                    0.05000000074505806,
+                                    0.3000000111192094
+                                  ],
+                                  "rotationY": -45,
+                                  "uv": [
+                                    0,
+                                    0
+                                  ],
+                                  "children": []
+                                },
+                                {
+                                  "name": "ropedecopration5",
+                                  "from": [
+                                    0.9238805770874023,
+                                    -1.4901161193847656e-8,
+                                    0.3826824724674225
+                                  ],
+                                  "to": [
+                                    1.2238805890083313,
+                                    1.899999961256981,
+                                    2.482682377099991
+                                  ],
+                                  "faces": {
+                                    "north": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        0.5,
+                                        1.5
+                                      ]
+                                    },
+                                    "east": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        2,
+                                        1.5
+                                      ]
+                                    },
+                                    "south": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        0.5,
+                                        1.5
+                                      ]
+                                    },
+                                    "west": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        2,
+                                        1.5
+                                      ]
+                                    },
+                                    "up": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        0.5,
+                                        2
+                                      ]
+                                    },
+                                    "down": {
+                                      "texture": "#leatherbinds",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        0.5,
+                                        2
+                                      ]
+                                    }
+                                  },
+                                  "rotationOrigin": [
+                                    0.9238804578781128,
+                                    -1.4901161193847656e-8,
+                                    0.3826824724674225
+                                  ],
+                                  "rotationY": -2.70667840140959e-7,
+                                  "uv": [
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "name": "ropedecopration5",
+                                      "from": [
+                                        0.800000011920929,
+                                        0.05000000074505806,
+                                        0.30000001192092896
+                                      ],
+                                      "to": [
+                                        1.100000023841858,
+                                        1.8499999530613422,
+                                        2.3999999165534973
+                                      ],
+                                      "faces": {
+                                        "north": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            0.5,
+                                            1.5
+                                          ]
+                                        },
+                                        "east": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            2,
+                                            1.5
+                                          ]
+                                        },
+                                        "south": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            0.5,
+                                            1.5
+                                          ]
+                                        },
+                                        "west": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            2,
+                                            1.5
+                                          ]
+                                        },
+                                        "up": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            0.5,
+                                            2
+                                          ]
+                                        },
+                                        "down": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            0.5,
+                                            2
+                                          ]
+                                        }
+                                      },
+                                      "rotationOrigin": [
+                                        0.7999998834858246,
+                                        0.05000000074505806,
+                                        0.3000000111192094
+                                      ],
+                                      "rotationY": -45,
+                                      "uv": [
+                                        0,
+                                        0
+                                      ],
+                                      "children": []
+                                    },
+                                    {
+                                      "name": "ropedecopration6",
+                                      "from": [
+                                        0.9238796234130859,
+                                        -1.4901161193847656e-8,
+                                        0.3826838433742523
+                                      ],
+                                      "to": [
+                                        1.223879635334015,
+                                        1.899999961256981,
+                                        2.4826837480068207
+                                      ],
+                                      "faces": {
+                                        "north": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            0.5,
+                                            1.5
+                                          ]
+                                        },
+                                        "east": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            2,
+                                            1.5
+                                          ]
+                                        },
+                                        "south": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            0.5,
+                                            1.5
+                                          ]
+                                        },
+                                        "west": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            2,
+                                            1.5
+                                          ]
+                                        },
+                                        "up": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            0.5,
+                                            2
+                                          ]
+                                        },
+                                        "down": {
+                                          "texture": "#leatherbinds",
+                                          "uv": [
+                                            0,
+                                            0,
+                                            0.5,
+                                            2
+                                          ]
+                                        }
+                                      },
+                                      "rotationOrigin": [
+                                        0.9238799214363098,
+                                        -1.4901161193847656e-8,
+                                        0.3826838433742523
+                                      ],
+                                      "rotationY": -2.70667840140959e-7,
+                                      "uv": [
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "name": "ropedecopration6",
+                                          "from": [
+                                            0.800000011920929,
+                                            0.05000000074505806,
+                                            0.30000001192092896
+                                          ],
+                                          "to": [
+                                            1.100000023841858,
+                                            1.8499999530613422,
+                                            2.3999999165534973
+                                          ],
+                                          "faces": {
+                                            "north": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                0.5,
+                                                1.5
+                                              ]
+                                            },
+                                            "east": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                2,
+                                                1.5
+                                              ]
+                                            },
+                                            "south": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                0.5,
+                                                1.5
+                                              ]
+                                            },
+                                            "west": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                2,
+                                                1.5
+                                              ]
+                                            },
+                                            "up": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                0.5,
+                                                2
+                                              ]
+                                            },
+                                            "down": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                0.5,
+                                                2
+                                              ]
+                                            }
+                                          },
+                                          "rotationOrigin": [
+                                            0.7999998834858246,
+                                            0.05000000074505806,
+                                            0.3000000111192094
+                                          ],
+                                          "rotationY": -45,
+                                          "uv": [
+                                            0,
+                                            0
+                                          ],
+                                          "children": []
+                                        },
+                                        {
+                                          "name": "ropedecopration7",
+                                          "from": [
+                                            -5.543276786804199,
+                                            -1.4901161193847656e-8,
+                                            -2.2961015701293945
+                                          ],
+                                          "to": [
+                                            -5.24327677488327,
+                                            1.899999961256981,
+                                            -0.19610166549682617
+                                          ],
+                                          "faces": {
+                                            "north": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                0.5,
+                                                1.5
+                                              ]
+                                            },
+                                            "east": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                2,
+                                                1.5
+                                              ]
+                                            },
+                                            "south": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                0.5,
+                                                1.5
+                                              ]
+                                            },
+                                            "west": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                2,
+                                                1.5
+                                              ]
+                                            },
+                                            "up": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                0.5,
+                                                2
+                                              ]
+                                            },
+                                            "down": {
+                                              "texture": "#leatherbinds",
+                                              "uv": [
+                                                0,
+                                                0,
+                                                0.5,
+                                                2
+                                              ]
+                                            }
+                                          },
+                                          "rotationOrigin": [
+                                            -5.543276786804199,
+                                            -1.4901161193847656e-8,
+                                            -2.2961015701293945
+                                          ],
+                                          "rotationY": -2.70667840140959e-7,
+                                          "uv": [
+                                            0,
+                                            0
+                                          ],
+                                          "children": [
+                                            {
+                                              "name": "ropedecopration7",
+                                              "from": [
+                                                0.800000011920929,
+                                                0.05000000074505806,
+                                                0.30000001192092896
+                                              ],
+                                              "to": [
+                                                1.100000023841858,
+                                                1.8499999530613422,
+                                                2.3999999165534973
+                                              ],
+                                              "faces": {
+                                                "north": {
+                                                  "texture": "#leatherbinds",
+                                                  "uv": [
+                                                    0,
+                                                    0,
+                                                    0.5,
+                                                    1.5
+                                                  ]
+                                                },
+                                                "east": {
+                                                  "texture": "#leatherbinds",
+                                                  "uv": [
+                                                    0,
+                                                    0,
+                                                    2,
+                                                    1.5
+                                                  ]
+                                                },
+                                                "south": {
+                                                  "texture": "#leatherbinds",
+                                                  "uv": [
+                                                    0,
+                                                    0,
+                                                    0.5,
+                                                    1.5
+                                                  ]
+                                                },
+                                                "west": {
+                                                  "texture": "#leatherbinds",
+                                                  "uv": [
+                                                    0,
+                                                    0,
+                                                    2,
+                                                    1.5
+                                                  ]
+                                                },
+                                                "up": {
+                                                  "texture": "#leatherbinds",
+                                                  "uv": [
+                                                    0,
+                                                    0,
+                                                    0.5,
+                                                    2
+                                                  ]
+                                                },
+                                                "down": {
+                                                  "texture": "#leatherbinds",
+                                                  "uv": [
+                                                    0,
+                                                    0,
+                                                    0.5,
+                                                    2
+                                                  ]
+                                                }
+                                              },
+                                              "rotationOrigin": [
+                                                0.7999998834858246,
+                                                0.05000000074505806,
+                                                0.3000000111192094
+                                              ],
+                                              "rotationY": -45,
+                                              "uv": [
+                                                0,
+                                                0
+                                              ],
+                                              "children": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "animations": []
+}

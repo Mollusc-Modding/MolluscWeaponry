@@ -1,0 +1,35 @@
+[
+  {
+    "enabled": false,
+    "ingredientPattern": "GGG,_T_",
+    "width": 3,
+    "height": 2,
+    "ingredients": {
+      "G": { "type": "item", "code": "game:drygrass" },
+      "T": { "type": "item", "code": "game:flaxtwine" }
+    },
+    "output": { "type": "item", "code": "molluscweaponry:daggerbag-crude", "quantity": 1 }
+  },
+  {
+    "enabled": false,
+    "ingredientPattern": "LTL",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "L": { "type": "item", "code": "game:leather-normal-*" },
+      "T": { "type": "item", "code": "game:flaxtwine" }
+    },
+    "output": { "type": "item", "code": "molluscweaponry:daggerbag-basic", "quantity": 1 }
+  },
+  {
+    "enabled": false,
+    "ingredientPattern": "LTL,LTL",
+    "width": 3,
+    "height": 2,
+    "ingredients": {
+      "L": { "type": "item", "code": "game:leather-sturdy-*" },
+      "T": { "type": "item", "code": "game:flaxtwine" }
+    },
+    "output": { "type": "item", "code": "molluscweaponry:daggerbag-sturdy", "quantity": 1 }
+  }
+]

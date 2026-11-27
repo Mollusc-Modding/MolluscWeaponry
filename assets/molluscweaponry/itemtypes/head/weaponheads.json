@@ -1,0 +1,164 @@
+{
+  "code": "weaponhead",
+  "class": "Item",
+  "variantgroups": [
+    {
+      "code": "weapon",
+      "states": [
+        "bardiche",
+        "claymore",
+        "glaive",
+        "greatfalx",
+        "shamshir",
+        "spatha",
+        "warcleaver",
+        "warhammer",
+        "zweihnder",
+        "khopesh",
+        "daggerthrow",
+        "armingsword",
+        "bastardsword",
+        "falcata",
+        "daneaxe",
+        "halberd",
+        "pike",
+        "poleaxe",
+        "shishpar",
+        "billhook"
+      ]
+    },
+    {
+      "code": "metal",
+      "states": [
+        "copper",
+        "tinbronze",
+        "iron",
+        "steel"
+      ]
+    }
+  ],
+  "shape": {
+    "base": "molluscweaponry:{weapon}_smith"
+  },
+  "behaviorsByType": {
+    "weaponhead-*-damascus": [
+      {
+        "name": "Quenchable"
+      },
+      {
+        "name": "MolluscQuenchTuning",
+        "properties": {
+          "breakChancePerQuench": 0.025,
+          "instabilityChance": 0.04,
+          "instabilityGrowth": 1.45,
+          "instabilityChancePerStack": 0.1,
+          "shatterChancePerStack": 0.025,
+          "durabilityPenaltyPerStack": 0.1
+        }
+      }
+    ],
+    "@weaponhead-.*-(iron|steel|ferrouranium|damascus)": [
+      {
+        "name": "Quenchable"
+      }
+    ],
+    "*": []
+  },
+  "texturesByType": {
+    "*": {
+      "iron": {
+        "base": "game:block/metal/ingot/{metal}"
+      },
+      "blade": {
+        "base": "game:block/metal/ingot/{metal}"
+      },
+      "blackbronze": {
+        "base": "game:block/metal/ingot/{metal}"
+      },
+      "string": {
+        "base": "game:block/metal/ingot/{metal}"
+      },
+      "metal": {
+        "base": "game:block/metal/ingot/{metal}"
+      },
+      "lead": {
+        "base": "game:block/metal/ingot/lead"
+      },
+      "handle": {
+        "base": "game:block/wood/debarked/oak"
+      },
+      "texture": {
+        "base": "game:block/metal/ingot/{metal}"
+      },
+      "texture1": {
+        "base": "game:block/metal/ingot/lead"
+      },
+      "texture2": {
+        "base": "game:block/wood/debarked/oak"
+      },
+      "tinbronze": {
+        "base": "game:block/metal/ingot/{metal}"
+      },
+      "metalblade": {
+        "base": "game:block/metal/ingot/{metal}"
+      }
+    }
+  },
+  "creativeinventory": {
+    "general": [
+      "*"
+    ],
+    "items": [
+      "*"
+    ]
+  },
+  "guiTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -45,
+      "y": 135,
+      "z": -180
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.5,
+      "z": 0.5
+    },
+    "scale": 1.5
+  },
+  "fpHandTransform": {
+    "translation": {
+      "x": -0.1,
+      "y": -0.1,
+      "z": 0
+    },
+    "rotation": {
+      "x": 15,
+      "y": 15,
+      "z": 90
+    },
+    "scale": 1.5
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.8,
+      "y": -0.45,
+      "z": -0.5
+    },
+    "rotation": {
+      "x": 90,
+      "y": 0,
+      "z": 0
+    },
+    "scale": 0.75
+  },
+  "attributesByType": {
+    "*": {
+      "forgable": true
+    }
+  }
+}

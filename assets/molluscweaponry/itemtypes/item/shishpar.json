@@ -1,0 +1,213 @@
+{
+  "code": "shishpar",
+  "class": "Item",
+  "behaviors": [
+    {
+      "name": "GroundStorable",
+      "properties": {
+        "layout": "WallHalves",
+        "wallOffY": 2,
+        "ctrlKey": true,
+        "selectionBox": {
+          "x1": 0,
+          "y1": 0,
+          "z1": 0,
+          "x2": 1,
+          "y2": 0.1,
+          "z2": 1
+        },
+        "collisionBox": {
+          "x1": 0,
+          "y1": 0,
+          "z1": 0,
+          "x2": 0,
+          "y2": 0,
+          "z2": 0
+        }
+      }
+    },
+    {
+      "name": "Buffable"
+    },
+    {
+      "name": "MolluscUnstable"
+    }
+  ],
+  "variantgroups": [
+    {
+      "code": "metal",
+      "states": [
+        "copper",
+        "tinbronze",
+        "iron",
+        "steel"
+      ]
+    },
+    {
+      "code": "handle",
+      "states": [
+        "wood",
+        "reinforced"
+      ]
+    }
+  ],
+  "shape": {
+    "base": "molluscweaponry:shishpar_full"
+  },
+  "texturesByType": {
+    "*-reinforced": {
+      "iron": {
+        "base": "game:block/metal/ingot/{metal}"
+      },
+      "handle": {
+        "base": "game:block/metal/ingot/iron"
+      }
+    },
+    "*": {
+      "iron": {
+        "base": "game:block/metal/ingot/{metal}"
+      }
+    }
+  },
+  "heldTpHitAnimation": "falx",
+  "attackRange": 2.3,
+  "attackPowerByType": {
+    "*-copper-reinforced": 5.3,
+    "*-tinbronze-reinforced": 6.4,
+    "*-iron-reinforced": 6.7,
+    "*-steel-reinforced": 8.1,
+    "*-ferrouranium-reinforced": 8.3,
+    "*-damascus-reinforced": 8.1,
+    "*-copper-*": 4.8,
+    "*-tinbronze-*": 5.9,
+    "*-iron-*": 6.2,
+    "*-steel-*": 7.6,
+    "*-ferrouranium-*": 7.8,
+    "*-damascus-*": 7.6
+  },
+  "durabilityByType": {
+    "*-copper-reinforced": 425,
+    "*-tinbronze-reinforced": 850,
+    "*-iron-reinforced": 1700,
+    "*-steel-reinforced": 3250,
+    "*-ferrouranium-reinforced": 3250,
+    "*-damascus-reinforced": 3750,
+    "*-copper-*": 350,
+    "*-tinbronze-*": 675,
+    "*-iron-*": 1350,
+    "*-steel-*": 2600,
+    "*-ferrouranium-*": 2600,
+    "*-damascus-*": 3000
+  },
+  "toolTierByType": {
+    "*-copper-*": 2,
+    "*-tinbronze-*": 3,
+    "*-iron-*": 4,
+    "*-steel-*": 5,
+    "*-ferrouranium-*": 6,
+    "*-damascus-*": 5
+  },
+  "attributes": {
+    "rackable": true,
+    "toolrackTransform": {
+      "translation": {
+        "x": -0.1,
+        "y": 0.6,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 180,
+        "z": 1
+      },
+      "scale": 1.03
+    },
+    "groundStorageTransform": {
+      "translation": {
+        "x": 0.24,
+        "y": 0.195,
+        "z": -0.06
+      },
+      "rotation": {
+        "x": 24,
+        "y": 61,
+        "z": -87
+      },
+      "scale": 0.725
+    },
+    "antlerMountable": true,
+    "onAntlerMountTransform": {
+      "translation": {
+        "x": -0.45,
+        "y": 0.533,
+        "z": -0.1
+      },
+      "rotation": {
+        "x": -90,
+        "y": 0,
+        "z": -90
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0,
+        "z": 0.5
+      },
+      "scale": 0.659
+    }
+  },
+  "creativeinventory": {
+    "general": [
+      "*"
+    ],
+    "items": [
+      "*"
+    ],
+    "tools": [
+      "*"
+    ]
+  },
+  "guiTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -45,
+      "y": 135,
+      "z": -180
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.5,
+      "z": 0.5
+    },
+    "scale": 1.5
+  },
+  "fpHandTransform": {
+    "translation": {
+      "x": -0.1,
+      "y": -0.1,
+      "z": 0
+    },
+    "rotation": {
+      "x": 15,
+      "y": 15,
+      "z": 90
+    },
+    "scale": 2
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -1.1,
+      "y": -0.55,
+      "z": -0.15
+    },
+    "rotation": {
+      "x": 90,
+      "y": 0,
+      "z": 0
+    },
+    "scale": 0.8
+  }
+}

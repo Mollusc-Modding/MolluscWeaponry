@@ -1,0 +1,110 @@
+{
+  "editor": {
+    "editorVersion": "VSMC2v0.6.1",
+    "allAngles": true,
+    "rootElementOrigins": [{}
+    ]
+  },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textureSizes": {
+    "blade": [
+      16,
+      16
+    ],
+    "leatherwrappedhandle": [
+      16,
+      16
+    ]
+  },
+  "textures": {
+    "blade": "game:block/metal/ingot/iron",
+    "leatherwrappedhandle": "game:block/leather/poor"
+  },
+  "elements": [
+    {
+      "name": "origin",
+      "from":[8.0,0.0,8.0],
+      "to":[8.0,0.0,8.0],
+      "faces": {
+        "north":{"uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+        "east":{"uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+        "south":{"uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+        "west":{"uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+        "up":{"uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+        "down":{"uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false}
+      },
+      "rotationOrigin":[8.0,0.0,8.0],
+      "uv":[0.0,0.0],
+      "children": [
+        {
+          "name": "blade2",
+          "from":[-2.0,-0.60000002384185791,0.0],
+          "to":[5.0,0.599999976158142,0.20000000298023224],
+          "faces": {
+            "north":{"texture": "#blade", "uv": [2.0, 13.0, 9.0, 14.0]},
+            "east":{"texture": "#blade", "uv": [0.5, 4.0, 1.0, 5.0], "windMode": [-1, -1, -1, -1]},
+            "south":{"texture": "#blade", "uv": [3.5, 6.5, 10.5, 7.5]},
+            "west":{"texture": "#blade", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+            "up":{"texture": "#blade", "uv": [7.0, 8.5, 14.0, 9.0]},
+            "down":{"texture": "#blade", "uv": [2.5, 12.5, 9.5, 13.0]}
+          },
+          "rotationOrigin":[-2.0,2.9802322387695313E-08,0.10000038146972656],
+          "uv":[0.0,0.0],
+          "children": [
+            {
+              "name": "bladetip2",
+              "from":[7.0,0.0,0.0],
+              "to":[9.0,0.5,0.2],
+              "faces": {
+                "north":{"texture": "#blade", "uv": [1.5, 0.5, 3.5, 1.0]},
+                "east":{"texture": "#blade", "uv": [0.0, 1.5, 0.5, 2.0]},
+                "south":{"texture": "#blade", "uv": [3.5, 6.0, 5.5, 6.5]},
+                "west":{"texture": "#blade", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                "up":{"texture": "#blade", "uv": [11.0, 2.5, 13.0, 3.0]},
+                "down":{"texture": "#blade", "uv": [5.0, 15.0, 7.0, 15.5]}
+              },
+              "rotationOrigin":[7.0,0.0,0.1],
+              "rotationY": -1.0,
+              "rotationZ": 10.0,
+              "uv":[0.0,0.0]
+            },
+            {
+              "name": "bladetip3",
+              "from":[8.8,0.4,0.0],
+              "to":[9.15,0.75,0.2],
+              "faces": {
+                "north":{"texture": "#blade", "uv": [7.0, 7.5, 7.5, 8.0]},
+                "east":{"texture": "#blade", "uv": [13.0, 10.0, 13.5, 10.5]},
+                "south":{"texture": "#blade", "uv": [6.5, 9.0, 7.0, 9.5]},
+                "west":{"texture": "#blade", "uv": [1.5, 2.0, 2.0, 2.5]},
+                "up":{"texture": "#blade", "uv": [9.5, 11.5, 10.0, 12.0]},
+                "down":{"texture": "#blade", "uv": [3.5, 6.0, 4.0, 6.5]}
+              },
+              "rotationOrigin":[9.0,0.6,0.0],
+              "rotationZ": -45.0,
+              "uv":[0.0,0.0]
+            },
+            {
+              "name": "bladetip4",
+              "from":[6.9000000953674316,0.699999988079071,0.0],
+              "to":[8.9000000953674316,1.199999988079071,0.2],
+              "faces": {
+                "north":{"texture": "#blade", "uv": [1.5, 0.5, 3.5, 1.0]},
+                "east":{"texture": "#blade", "uv": [0.0, 1.5, 0.5, 2.0]},
+                "south":{"texture": "#blade", "uv": [3.5, 6.0, 5.5, 6.5]},
+                "west":{"texture": "#blade", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                "up":{"texture": "#blade", "uv": [11.0, 2.5, 13.0, 3.0]},
+                "down":{"texture": "#blade", "uv": [5.0, 15.0, 7.0, 15.5]}
+              },
+              "rotationOrigin":[6.9000000953674316,0.699999988079071,0.1],
+              "rotationZ": -10.0,
+              "uv":[0.0,0.0]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "animations": []
+}

@@ -1,0 +1,115 @@
+{
+  "code": "glaive",
+  "class": "Item",
+  "behaviors": [
+    {
+      "name": "GroundStorable",
+      "properties": {
+        "layout": "WallHalves",
+        "wallOffY": 2,
+        "ctrlKey": true,
+        "selectionBox": { "x1": 0, "y1": 0, "z1": 0, "x2": 1, "y2": 0.1, "z2": 1 },
+        "collisionBox": { "x1": 0, "y1": 0, "z1": 0, "x2": 0, "y2": 0, "z2": 0 }
+      }
+    },
+    { "name": "Buffable" },
+    { "name": "MolluscUnstable" }
+  ],
+  "variantgroups": [
+    { "code": "metal", "states": ["copper", "tinbronze", "iron", "steel"] },
+    { "code": "handle", "states": ["wood", "reinforced"] }
+  ],
+  "shape": {
+    "base": "molluscweaponry:glaive_full"
+  },
+  "texturesByType": {
+    "*-reinforced": {
+      "blackbronze": { "base": "game:block/metal/ingot/{metal}" },
+      "handle": { "base": "game:block/metal/ingot/iron" },
+      "texture2": { "base": "game:block/metal/ingot/iron" },
+      "debarked/oak": { "base": "game:block/metal/ingot/iron" }
+    },
+    "*": {
+      "blackbronze": { "base": "game:block/metal/ingot/{metal}" }
+    }
+  },
+  "heldTpHitAnimation": "spearhit",
+  "attackRange": 3.5,
+  "attackPowerByType": {
+    "*-copper-reinforced": 4.5,
+    "*-tinbronze-reinforced": 5.5,
+    "*-iron-reinforced": 6.5,
+    "*-steel-reinforced": 7.6,
+    "*-ferrouranium-reinforced": 7.6,
+    "*-damascus-reinforced": 7.6,
+    "*-copper-*": 4.0,
+    "*-tinbronze-*": 5.0,
+    "*-iron-*": 6.0,
+    "*-steel-*": 7.1,
+    "*-ferrouranium-*": 7.1,
+    "*-damascus-*": 7.1
+  },
+  "durabilityByType": {
+    "*-copper-reinforced": 400,
+    "*-tinbronze-reinforced": 565,
+    "*-iron-reinforced": 1000,
+    "*-steel-reinforced": 1750,
+    "*-ferrouranium-reinforced": 2000,
+    "*-damascus-reinforced": 2000,
+    "*-copper-*": 320,
+    "*-tinbronze-*": 450,
+    "*-iron-*": 800,
+    "*-steel-*": 1400,
+    "*-ferrouranium-*": 1600,
+    "*-damascus-*": 1600
+  },
+  "toolTierByType": {
+    "*-copper-*": 2,
+    "*-tinbronze-*": 3,
+    "*-iron-*": 4,
+    "*-steel-*": 5,
+    "*-ferrouranium-*": 5,
+    "*-damascus-*": 5
+  },
+  "attributes": {
+    "rackable": true,
+    "toolrackTransform": {
+      "translation": { "x": -0.1, "y": 0.6, "z": 0 },
+      "rotation": { "x": 0, "y": 180, "z": 1 },
+      "scale": 1.03
+    },
+    "groundStorageTransform": {
+      "translation": { "x": 0.24, "y": 0.195, "z": -0.06 },
+      "rotation": { "x": 24, "y": 61, "z": -87 },
+      "scale": 0.725
+    },
+    "antlerMountable": true,
+    "onAntlerMountTransform": {
+      "translation": { "x": -0.4, "y": 1.4, "z": 0 },
+      "rotation": { "x": -180, "y": 0, "z": -90 },
+      "origin": { "x": 0.5, "y": 0, "z": 0.5 },
+      "scale": 0.659
+    }
+  },
+  "creativeinventory": {
+    "general": ["*"],
+    "items": ["*"],
+    "tools": ["*"]
+  },
+  "guiTransform": {
+    "translation": { "x": 0, "y": 0, "z": 0 },
+    "rotation": { "x": -45, "y": 135, "z": -180 },
+    "origin": { "x": 0.5, "y": 0.5, "z": 0.5 },
+    "scale": 1.5
+  },
+  "fpHandTransform": {
+    "translation": { "x": -0.1, "y": -0.1, "z": 0 },
+    "rotation": { "x": 15, "y": 15, "z": 90 },
+    "scale": 2.0
+  },
+  "tpHandTransform": {
+    "translation": { "x": -1.75, "y": -0.65, "z": -1.15 },
+    "rotation": { "x": -90, "y": 0, "z": 0 },
+    "scale": 0.75
+  }
+}

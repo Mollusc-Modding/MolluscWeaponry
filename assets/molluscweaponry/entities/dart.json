@@ -1,0 +1,50 @@
+{
+  "code": "dart",
+  "class": "EntityProjectile",
+  "tags": [
+    "inanimate",
+    "projectile"
+  ],
+  "hitboxSize": {
+    "x": 0.1,
+    "y": 0.1
+  },
+  "attributes": {
+    "isProjectile": true
+  },
+  "client": {
+    "renderer": "Shape",
+    "shape": {
+      "base": "molluscweaponry:dart"
+    },
+    "behaviors": [
+      {
+        "code": "passivephysics",
+        "groundDragFactor": 1,
+        "airDragFactor": 0.15,
+        "gravityFactor": 0.5
+      },
+      {
+        "code": "interpolateposition"
+      }
+    ]
+  },
+  "server": {
+    "behaviors": [
+      {
+        "code": "passivephysics",
+        "groundDragFactor": 1,
+        "airDragFactor": 0.15,
+        "gravityFactor": 0.5
+      },
+      {
+        "code": "despawn",
+        "minSeconds": 600
+      },
+      {
+        "code": "entitystatetags"
+      }
+    ]
+  },
+  "sounds": {}
+}

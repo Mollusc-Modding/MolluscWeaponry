@@ -1,0 +1,2950 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textureSizes": {
+    "metal": [
+      16,
+      16
+    ],
+    "handle": [
+      16,
+      16
+    ]
+  },
+  "textures": {
+    "metal": "game:block/metal/ingot/iron",
+    "handle": "game:block/wood/debarked/oak"
+  },
+  "elements": [
+    {
+      "name": "origin",
+      "from": [
+        8,
+        0,
+        8
+      ],
+      "to": [
+        8,
+        0,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "east": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "south": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "west": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "up": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        },
+        "down": {
+          "texture": "#",
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "enabled": false,
+          "autoUv": false,
+          "snapUV": false
+        }
+      },
+      "rotationOrigin": [
+        8,
+        0,
+        8
+      ],
+      "uv": [
+        0,
+        0
+      ],
+      "children": [
+        {
+          "name": "handle1",
+          "from": [
+            -8,
+            -0.75,
+            -0.75
+          ],
+          "to": [
+            8,
+            0.75,
+            0.75
+          ],
+          "faces": {
+            "north": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                4,
+                16,
+                5.5
+              ],
+              "enabled": false
+            },
+            "east": {
+              "texture": "#handle",
+              "uv": [
+                10.5,
+                7,
+                12,
+                8.5
+              ],
+              "enabled": false
+            },
+            "south": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                2.5,
+                16,
+                4
+              ],
+              "enabled": false
+            },
+            "west": {
+              "texture": "#handle",
+              "uv": [
+                6,
+                5,
+                7.5,
+                6.5
+              ],
+              "windMode": [
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              "enabled": false
+            },
+            "up": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                12.5,
+                16,
+                14
+              ],
+              "enabled": false
+            },
+            "down": {
+              "texture": "#handle",
+              "uv": [
+                0,
+                12,
+                16,
+                13.5
+              ],
+              "enabled": false
+            }
+          },
+          "rotationOrigin": [
+            0,
+            0,
+            0
+          ],
+          "uv": [
+            0,
+            0
+          ],
+          "children": [
+            {
+              "name": "socket",
+              "from": [
+                13.5,
+                -0.2,
+                -0.2
+              ],
+              "to": [
+                15.5,
+                1.7,
+                1.7
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#metal",
+                  "uv": [
+                    8,
+                    7,
+                    10,
+                    8.5
+                  ]
+                },
+                "east": {
+                  "texture": "#metal",
+                  "uv": [
+                    4.5,
+                    2,
+                    6,
+                    3.5
+                  ]
+                },
+                "south": {
+                  "texture": "#metal",
+                  "uv": [
+                    6,
+                    11,
+                    8,
+                    12.5
+                  ]
+                },
+                "west": {
+                  "texture": "#metal",
+                  "uv": [
+                    12.5,
+                    2,
+                    14,
+                    3.5
+                  ]
+                },
+                "up": {
+                  "texture": "#metal",
+                  "uv": [
+                    4,
+                    0,
+                    6,
+                    1.5
+                  ]
+                },
+                "down": {
+                  "texture": "#metal",
+                  "uv": [
+                    12.5,
+                    10,
+                    14.5,
+                    11.5
+                  ]
+                }
+              },
+              "rotationOrigin": [
+                14.5,
+                0.7,
+                0.8
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "name": "bladeneck",
+                  "from": [
+                    0.10000000149011612,
+                    0.7,
+                    -2.5
+                  ],
+                  "to": [
+                    1.900000001490116,
+                    1.2,
+                    0
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metal",
+                      "uv": [
+                        9,
+                        4,
+                        10.5,
+                        4.5
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        12.5,
+                        1,
+                        15,
+                        1.5
+                      ]
+                    },
+                    "south": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        12,
+                        0,
+                        14.5,
+                        0.5
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        3.5,
+                        8.5,
+                        5,
+                        11
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        13.5,
+                        13.5,
+                        15,
+                        16
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    1.000000001490116,
+                    1,
+                    -1
+                  ],
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "blademiddle",
+                      "from": [
+                        -0.30000001192092896,
+                        0.15,
+                        -1.5
+                      ],
+                      "to": [
+                        2.699999988079071,
+                        0.35,
+                        0.5
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#metal",
+                          "uv": [
+                            3.5,
+                            0.5,
+                            6.5,
+                            1
+                          ]
+                        },
+                        "east": {
+                          "texture": "#metal",
+                          "uv": [
+                            8.5,
+                            7.5,
+                            10.5,
+                            8
+                          ]
+                        },
+                        "south": {
+                          "texture": "#metal",
+                          "uv": [
+                            11.5,
+                            14,
+                            14.5,
+                            14.5
+                          ]
+                        },
+                        "west": {
+                          "texture": "#metal",
+                          "uv": [
+                            4,
+                            1,
+                            6,
+                            1.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metal",
+                          "uv": [
+                            4,
+                            6.5,
+                            7,
+                            8.5
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metal",
+                          "uv": [
+                            8,
+                            6.5,
+                            11,
+                            8.5
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        1.199999988079071,
+                        0.25,
+                        0.5
+                      ],
+                      "rotationY": 14,
+                      "rotationZ": 180,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "name": "bladehorn1",
+                          "from": [
+                            3,
+                            0,
+                            0
+                          ],
+                          "to": [
+                            4.5,
+                            0.2,
+                            2
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#metal",
+                              "uv": [
+                                4,
+                                12.5,
+                                5.5,
+                                13
+                              ]
+                            },
+                            "east": {
+                              "texture": "#metal",
+                              "uv": [
+                                13,
+                                12,
+                                15,
+                                12.5
+                              ]
+                            },
+                            "south": {
+                              "texture": "#metal",
+                              "uv": [
+                                7,
+                                3.5,
+                                8.5,
+                                4
+                              ]
+                            },
+                            "west": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "up": {
+                              "texture": "#metal",
+                              "uv": [
+                                2,
+                                11.5,
+                                3.5,
+                                13.5
+                              ]
+                            },
+                            "down": {
+                              "texture": "#metal",
+                              "uv": [
+                                2.5,
+                                8,
+                                4,
+                                10
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            3,
+                            0.1,
+                            0
+                          ],
+                          "rotationY": -15,
+                          "rotationZ": -0.10000000149011612,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "name": "bladehorn2",
+                              "from": [
+                                1.5,
+                                0,
+                                0
+                              ],
+                              "to": [
+                                3.5,
+                                0.2,
+                                1
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    14,
+                                    12,
+                                    16,
+                                    12.5
+                                  ]
+                                },
+                                "east": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    5.5,
+                                    14,
+                                    6.5,
+                                    14.5
+                                  ]
+                                },
+                                "south": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    13,
+                                    13,
+                                    15,
+                                    13.5
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    8,
+                                    13.5,
+                                    9,
+                                    14
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    10,
+                                    7,
+                                    12,
+                                    8
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    11.5,
+                                    10.5,
+                                    13.5,
+                                    11.5
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                1.5,
+                                0.1,
+                                0
+                              ],
+                              "rotationY": -10,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": []
+                            },
+                            {
+                              "name": "bladeback2",
+                              "from": [
+                                1.5,
+                                0.0010000000474974513,
+                                1
+                              ],
+                              "to": [
+                                3,
+                                0.20100000004749763,
+                                2
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    1,
+                                    10.5,
+                                    2.5,
+                                    11
+                                  ]
+                                },
+                                "east": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    3,
+                                    10,
+                                    4,
+                                    10.5
+                                  ]
+                                },
+                                "south": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    3.5,
+                                    1,
+                                    5,
+                                    1.5
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "up": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    11.5,
+                                    10,
+                                    13,
+                                    11
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    4.5,
+                                    10.5,
+                                    6,
+                                    11.5
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                1.5,
+                                0.10100000004749754,
+                                2
+                              ],
+                              "rotationY": 28,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "name": "bladebeard1",
+                          "from": [
+                            -1,
+                            0,
+                            0
+                          ],
+                          "to": [
+                            0,
+                            0.2,
+                            2
+                          ],
+                          "faces": {
+                            "north": {
+                              "texture": "#metal",
+                              "uv": [
+                                0.5,
+                                14,
+                                1.5,
+                                14.5
+                              ]
+                            },
+                            "east": {
+                              "texture": "#",
+                              "uv": [
+                                0,
+                                0,
+                                1,
+                                1
+                              ],
+                              "enabled": false,
+                              "autoUv": false,
+                              "snapUV": false
+                            },
+                            "south": {
+                              "texture": "#metal",
+                              "uv": [
+                                1.5,
+                                4.5,
+                                2.5,
+                                5
+                              ]
+                            },
+                            "west": {
+                              "texture": "#metal",
+                              "uv": [
+                                0.5,
+                                1,
+                                2.5,
+                                1.5
+                              ]
+                            },
+                            "up": {
+                              "texture": "#metal",
+                              "uv": [
+                                9,
+                                2.5,
+                                10,
+                                4.5
+                              ]
+                            },
+                            "down": {
+                              "texture": "#metal",
+                              "uv": [
+                                13,
+                                2.5,
+                                14,
+                                4.5
+                              ]
+                            }
+                          },
+                          "rotationOrigin": [
+                            0,
+                            0.1,
+                            0
+                          ],
+                          "rotationY": 10,
+                          "rotationZ": -0.10000000149011612,
+                          "uv": [
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "name": "bladebeard2",
+                              "from": [
+                                -1,
+                                0,
+                                0
+                              ],
+                              "to": [
+                                0,
+                                0.2,
+                                1
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    14,
+                                    11,
+                                    15,
+                                    11.5
+                                  ]
+                                },
+                                "east": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "south": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    7,
+                                    1.5,
+                                    8,
+                                    2
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    4.5,
+                                    11,
+                                    5.5,
+                                    11.5
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    5.5,
+                                    8,
+                                    6.5,
+                                    9
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    3.5,
+                                    12,
+                                    4.5,
+                                    13
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                0,
+                                0.1,
+                                0
+                              ],
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "name": "bladebeard3",
+                                  "from": [
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "to": [
+                                    0.8500000238418579,
+                                    0.2,
+                                    0.75
+                                  ],
+                                  "faces": {
+                                    "north": {
+                                      "texture": "#",
+                                      "uv": [
+                                        0,
+                                        0,
+                                        1,
+                                        1
+                                      ],
+                                      "enabled": false,
+                                      "autoUv": false,
+                                      "snapUV": false
+                                    },
+                                    "east": {
+                                      "texture": "#metal",
+                                      "uv": [
+                                        10.5,
+                                        11.5,
+                                        11,
+                                        12
+                                      ],
+                                      "windMode": [
+                                        -1,
+                                        -1,
+                                        -1,
+                                        -1
+                                      ]
+                                    },
+                                    "south": {
+                                      "texture": "#metal",
+                                      "uv": [
+                                        12.5,
+                                        0.5,
+                                        13,
+                                        1
+                                      ]
+                                    },
+                                    "west": {
+                                      "texture": "#metal",
+                                      "uv": [
+                                        3.5,
+                                        15,
+                                        4,
+                                        15.5
+                                      ]
+                                    },
+                                    "up": {
+                                      "texture": "#metal",
+                                      "uv": [
+                                        1,
+                                        10.5,
+                                        1.5,
+                                        11
+                                      ]
+                                    },
+                                    "down": {
+                                      "texture": "#metal",
+                                      "uv": [
+                                        3,
+                                        0,
+                                        3.5,
+                                        0.5
+                                      ]
+                                    }
+                                  },
+                                  "rotationOrigin": [
+                                    0,
+                                    0.1,
+                                    0
+                                  ],
+                                  "rotationY": -45,
+                                  "rotationZ": 1,
+                                  "uv": [
+                                    0,
+                                    0
+                                  ],
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "name": "bladeback1",
+                              "from": [
+                                -1.2999999523162842,
+                                0.0010000000474974513,
+                                0.8999999761581421
+                              ],
+                              "to": [
+                                0.10000002384185791,
+                                0.20100000004749746,
+                                1.899999976158142
+                              ],
+                              "faces": {
+                                "north": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "east": {
+                                  "texture": "#",
+                                  "uv": [
+                                    0,
+                                    0,
+                                    1,
+                                    1
+                                  ],
+                                  "enabled": false,
+                                  "autoUv": false,
+                                  "snapUV": false
+                                },
+                                "south": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    8.5,
+                                    10,
+                                    9.5,
+                                    10.5
+                                  ]
+                                },
+                                "west": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    3.5,
+                                    9.5,
+                                    4.5,
+                                    10
+                                  ]
+                                },
+                                "up": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    6,
+                                    4,
+                                    7,
+                                    5
+                                  ]
+                                },
+                                "down": {
+                                  "texture": "#metal",
+                                  "uv": [
+                                    9.5,
+                                    5.5,
+                                    10.5,
+                                    6.5
+                                  ]
+                                }
+                              },
+                              "rotationOrigin": [
+                                -0.09999995231628422,
+                                0.10100000004749746,
+                                1.899999976158142
+                              ],
+                              "rotationY": -45,
+                              "uv": [
+                                0,
+                                0
+                              ],
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "spikemiddle",
+                  "from": [
+                    0.5,
+                    0.699999988079071,
+                    1.9
+                  ],
+                  "to": [
+                    1.5,
+                    1.199999988079071,
+                    3.4
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        13,
+                        0.5,
+                        14.5,
+                        1
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        1.5,
+                        13,
+                        2.5,
+                        13.5
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        6.5,
+                        11,
+                        8,
+                        11.5
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0.5,
+                        9,
+                        1.5,
+                        10.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        12,
+                        3,
+                        13,
+                        4.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    1,
+                    0.699999988079071,
+                    1.9
+                  ],
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "spike1",
+                      "from": [
+                        0,
+                        0.15,
+                        1.5
+                      ],
+                      "to": [
+                        0.5,
+                        0.35,
+                        3
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#metal",
+                          "uv": [
+                            3.5,
+                            13,
+                            5,
+                            13.5
+                          ]
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#metal",
+                          "uv": [
+                            2,
+                            13,
+                            3.5,
+                            13.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metal",
+                          "uv": [
+                            14,
+                            7.5,
+                            14.5,
+                            9
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metal",
+                          "uv": [
+                            7.5,
+                            11.5,
+                            8,
+                            13
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0,
+                        0.3,
+                        1.5
+                      ],
+                      "rotationY": 10,
+                      "rotationZ": 1,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    },
+                    {
+                      "name": "spike2",
+                      "from": [
+                        0.5,
+                        0.15,
+                        1.5
+                      ],
+                      "to": [
+                        1,
+                        0.35,
+                        3
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#metal",
+                          "uv": [
+                            2.5,
+                            0,
+                            4,
+                            0.5
+                          ]
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#metal",
+                          "uv": [
+                            9.5,
+                            2,
+                            11,
+                            2.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metal",
+                          "uv": [
+                            6.5,
+                            7,
+                            7,
+                            8.5
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metal",
+                          "uv": [
+                            1,
+                            5.5,
+                            1.5,
+                            7
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        1,
+                        0.3,
+                        1.5
+                      ],
+                      "rotationY": -10,
+                      "rotationZ": -1,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    },
+                    {
+                      "name": "spikemiddle1",
+                      "from": [
+                        0.49236753582954407,
+                        0.15000003576278687,
+                        2.7323532104492188
+                      ],
+                      "to": [
+                        0.8423675298690796,
+                        0.3500000387430191,
+                        3.067353218793869
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#metal",
+                          "uv": [
+                            13,
+                            0.5,
+                            13.5,
+                            1
+                          ]
+                        },
+                        "south": {
+                          "texture": "#metal",
+                          "uv": [
+                            1.5,
+                            13,
+                            2,
+                            13.5
+                          ]
+                        },
+                        "west": {
+                          "texture": "#metal",
+                          "uv": [
+                            6.5,
+                            11,
+                            7,
+                            11.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metal",
+                          "uv": [
+                            0.5,
+                            9,
+                            1,
+                            9.5
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metal",
+                          "uv": [
+                            12,
+                            3,
+                            12.5,
+                            3.5
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0.49236786365509033,
+                        0.15000003576278687,
+                        2.7323529720306396
+                      ],
+                      "rotationY": -45.000003814697266,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "spikemiddle2",
+                  "from": [
+                    2.5,
+                    0.699999988079071,
+                    1
+                  ],
+                  "to": [
+                    3.5,
+                    1.199999988079071,
+                    4.5
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        7.5,
+                        5,
+                        11,
+                        5.5
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        1.5,
+                        13,
+                        2.5,
+                        13.5
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        6.5,
+                        11,
+                        10,
+                        11.5
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0.5,
+                        9,
+                        1.5,
+                        12.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        12,
+                        3,
+                        13,
+                        6.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    3,
+                    0.699999988079071,
+                    1
+                  ],
+                  "rotationY": 90,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "spike3",
+                      "from": [
+                        0,
+                        0.15,
+                        3.5
+                      ],
+                      "to": [
+                        0.5,
+                        0.35,
+                        5
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#metal",
+                          "uv": [
+                            3.5,
+                            13,
+                            5,
+                            13.5
+                          ]
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#metal",
+                          "uv": [
+                            2,
+                            13,
+                            3.5,
+                            13.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metal",
+                          "uv": [
+                            14,
+                            7.5,
+                            14.5,
+                            9
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metal",
+                          "uv": [
+                            7.5,
+                            11.5,
+                            8,
+                            13
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0,
+                        0.3,
+                        3.5
+                      ],
+                      "rotationY": 10,
+                      "rotationZ": 1,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    },
+                    {
+                      "name": "spike3",
+                      "from": [
+                        0.5,
+                        0.15,
+                        3.5
+                      ],
+                      "to": [
+                        1,
+                        0.35,
+                        5
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#metal",
+                          "uv": [
+                            2.5,
+                            0,
+                            4,
+                            0.5
+                          ]
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#metal",
+                          "uv": [
+                            9.5,
+                            2,
+                            11,
+                            2.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metal",
+                          "uv": [
+                            6.5,
+                            7,
+                            7,
+                            8.5
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metal",
+                          "uv": [
+                            1,
+                            5.5,
+                            1.5,
+                            7
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        1,
+                        0.3,
+                        3.5
+                      ],
+                      "rotationY": -10,
+                      "rotationZ": -1,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    },
+                    {
+                      "name": "spikemiddle2",
+                      "from": [
+                        0.49236753582954407,
+                        0.15000003576278687,
+                        4.73199987411499
+                      ],
+                      "to": [
+                        0.8423675298690796,
+                        0.3500000387430191,
+                        5.0669998824596405
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#metal",
+                          "uv": [
+                            13,
+                            0.5,
+                            13.5,
+                            1
+                          ]
+                        },
+                        "south": {
+                          "texture": "#metal",
+                          "uv": [
+                            1.5,
+                            13,
+                            2,
+                            13.5
+                          ]
+                        },
+                        "west": {
+                          "texture": "#metal",
+                          "uv": [
+                            6.5,
+                            11,
+                            7,
+                            11.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metal",
+                          "uv": [
+                            0.5,
+                            9,
+                            1,
+                            9.5
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metal",
+                          "uv": [
+                            12,
+                            3,
+                            12.5,
+                            3.5
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0.49236786365509033,
+                        0.15000003576278687,
+                        4.731999635696411
+                      ],
+                      "rotationY": -45.000003814697266,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "spikemiddle3",
+                  "from": [
+                    2.5,
+                    0.949999988079071,
+                    0.75
+                  ],
+                  "to": [
+                    3.5,
+                    1.449999988079071,
+                    4.25
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#",
+                      "uv": [
+                        0,
+                        0,
+                        1,
+                        1
+                      ],
+                      "enabled": false,
+                      "autoUv": false,
+                      "snapUV": false
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        7.5,
+                        5,
+                        11,
+                        5.5
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        1.5,
+                        13,
+                        2.5,
+                        13.5
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        6.5,
+                        11,
+                        10,
+                        11.5
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0.5,
+                        9,
+                        1.5,
+                        12.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        12,
+                        3,
+                        13,
+                        6.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    3,
+                    0.949999988079071,
+                    0.75
+                  ],
+                  "rotationY": 90,
+                  "rotationZ": 90,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "name": "spike4",
+                      "from": [
+                        0,
+                        0.15,
+                        3.5
+                      ],
+                      "to": [
+                        0.5,
+                        0.35,
+                        5
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#metal",
+                          "uv": [
+                            3.5,
+                            13,
+                            5,
+                            13.5
+                          ]
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#metal",
+                          "uv": [
+                            2,
+                            13,
+                            3.5,
+                            13.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metal",
+                          "uv": [
+                            14,
+                            7.5,
+                            14.5,
+                            9
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metal",
+                          "uv": [
+                            7.5,
+                            11.5,
+                            8,
+                            13
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0,
+                        0.3,
+                        3.5
+                      ],
+                      "rotationY": 10,
+                      "rotationZ": 1,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    },
+                    {
+                      "name": "spike4",
+                      "from": [
+                        0.5,
+                        0.15,
+                        3.5
+                      ],
+                      "to": [
+                        1,
+                        0.35,
+                        5
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#metal",
+                          "uv": [
+                            2.5,
+                            0,
+                            4,
+                            0.5
+                          ]
+                        },
+                        "south": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "west": {
+                          "texture": "#metal",
+                          "uv": [
+                            9.5,
+                            2,
+                            11,
+                            2.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metal",
+                          "uv": [
+                            6.5,
+                            7,
+                            7,
+                            8.5
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metal",
+                          "uv": [
+                            1,
+                            5.5,
+                            1.5,
+                            7
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        1,
+                        0.3,
+                        3.5
+                      ],
+                      "rotationY": -10,
+                      "rotationZ": -1,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    },
+                    {
+                      "name": "spikemiddle3",
+                      "from": [
+                        0.49236753582954407,
+                        0.15000003576278687,
+                        4.73199987411499
+                      ],
+                      "to": [
+                        0.8423675298690796,
+                        0.3500000387430191,
+                        5.0669998824596405
+                      ],
+                      "faces": {
+                        "north": {
+                          "texture": "#",
+                          "uv": [
+                            0,
+                            0,
+                            1,
+                            1
+                          ],
+                          "enabled": false,
+                          "autoUv": false,
+                          "snapUV": false
+                        },
+                        "east": {
+                          "texture": "#metal",
+                          "uv": [
+                            13,
+                            0.5,
+                            13.5,
+                            1
+                          ]
+                        },
+                        "south": {
+                          "texture": "#metal",
+                          "uv": [
+                            1.5,
+                            13,
+                            2,
+                            13.5
+                          ]
+                        },
+                        "west": {
+                          "texture": "#metal",
+                          "uv": [
+                            6.5,
+                            11,
+                            7,
+                            11.5
+                          ]
+                        },
+                        "up": {
+                          "texture": "#metal",
+                          "uv": [
+                            0.5,
+                            9,
+                            1,
+                            9.5
+                          ]
+                        },
+                        "down": {
+                          "texture": "#metal",
+                          "uv": [
+                            12,
+                            3,
+                            12.5,
+                            3.5
+                          ]
+                        }
+                      },
+                      "rotationOrigin": [
+                        0.49236786365509033,
+                        0.15000003576278687,
+                        4.731999635696411
+                      ],
+                      "rotationY": -45.000003814697266,
+                      "uv": [
+                        0,
+                        0
+                      ],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "socket1",
+              "from": [
+                4.5,
+                -0.11999999731779099,
+                0.10000000149011612
+              ],
+              "to": [
+                13.5,
+                1.5800000503659248,
+                1.3999999538064003
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#metal",
+                  "uv": [
+                    5,
+                    7,
+                    14,
+                    8.5
+                  ]
+                },
+                "east": {
+                  "texture": "#metal",
+                  "uv": [
+                    4.5,
+                    2,
+                    5.5,
+                    3.5
+                  ]
+                },
+                "south": {
+                  "texture": "#metal",
+                  "uv": [
+                    4,
+                    11,
+                    13,
+                    12.5
+                  ]
+                },
+                "west": {
+                  "texture": "#metal",
+                  "uv": [
+                    12.5,
+                    2,
+                    13.5,
+                    3.5
+                  ]
+                },
+                "up": {
+                  "texture": "#metal",
+                  "uv": [
+                    4.5,
+                    2,
+                    13.5,
+                    3
+                  ]
+                },
+                "down": {
+                  "texture": "#metal",
+                  "uv": [
+                    3.5,
+                    10,
+                    12.5,
+                    11
+                  ]
+                }
+              },
+              "rotationOrigin": [
+                5.5,
+                0.7800000026822089,
+                1.1000000014901161
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "name": "Nil",
+                  "from": [
+                    0.4000000059604645,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "to": [
+                    0.7000000178813934,
+                    1.7999999970197678,
+                    0.949999988079071
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    0.4000000059604645,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Nil1",
+                  "from": [
+                    1.399999976158142,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "to": [
+                    1.699999988079071,
+                    1.7999999970197678,
+                    0.949999988079071
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    1.399999976158142,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Nil2",
+                  "from": [
+                    2.4000000953674316,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "to": [
+                    2.7000001072883606,
+                    1.7999999970197678,
+                    0.949999988079071
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    2.4000000953674316,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Nil3",
+                  "from": [
+                    3.4000000953674316,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "to": [
+                    3.7000001072883606,
+                    1.7999999970197678,
+                    0.949999988079071
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    3.4000000953674316,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Nil4",
+                  "from": [
+                    4.400000095367432,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "to": [
+                    4.700000107288361,
+                    1.7999999970197678,
+                    0.949999988079071
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    4.400000095367432,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Nil5",
+                  "from": [
+                    5.400000095367432,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "to": [
+                    5.700000107288361,
+                    1.7999999970197678,
+                    0.949999988079071
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    5.400000095367432,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Nil6",
+                  "from": [
+                    6.400000095367432,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "to": [
+                    6.700000107288361,
+                    1.7999999970197678,
+                    0.949999988079071
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    6.400000095367432,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Nil7",
+                  "from": [
+                    7.400000095367432,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "to": [
+                    7.700000107288361,
+                    1.7999999970197678,
+                    0.949999988079071
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    7.400000095367432,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                },
+                {
+                  "name": "Nil8",
+                  "from": [
+                    8.399999618530273,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "to": [
+                    8.699999630451202,
+                    1.7999999970197678,
+                    0.949999988079071
+                  ],
+                  "faces": {
+                    "north": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "east": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "south": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "west": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        2
+                      ]
+                    },
+                    "up": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    },
+                    "down": {
+                      "texture": "#metal",
+                      "uv": [
+                        0,
+                        0,
+                        0.5,
+                        0.5
+                      ]
+                    }
+                  },
+                  "rotationOrigin": [
+                    8.399999618530273,
+                    -0.20000000298023224,
+                    0.6499999761581421
+                  ],
+                  "rotationY": 45,
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "socket2",
+              "from": [
+                15.5,
+                -0.11999999731779099,
+                -0.10000000149011612
+              ],
+              "to": [
+                16.5,
+                1.5800000503659248,
+                1.6000000461935997
+              ],
+              "faces": {
+                "north": {
+                  "texture": "#metal",
+                  "uv": [
+                    5,
+                    7,
+                    6,
+                    8.5
+                  ]
+                },
+                "east": {
+                  "texture": "#metal",
+                  "uv": [
+                    4.5,
+                    2,
+                    6,
+                    3.5
+                  ]
+                },
+                "south": {
+                  "texture": "#metal",
+                  "uv": [
+                    4,
+                    11,
+                    5,
+                    12.5
+                  ]
+                },
+                "west": {
+                  "texture": "#metal",
+                  "uv": [
+                    12.5,
+                    2,
+                    14,
+                    3.5
+                  ]
+                },
+                "up": {
+                  "texture": "#metal",
+                  "uv": [
+                    4.5,
+                    2,
+                    5.5,
+                    3.5
+                  ]
+                },
+                "down": {
+                  "texture": "#metal",
+                  "uv": [
+                    3.5,
+                    10,
+                    4.5,
+                    11.5
+                  ]
+                }
+              },
+              "rotationOrigin": [
+                16.5,
+                0.7800000026822089,
+                0.8999999985098839
+              ],
+              "uv": [
+                0,
+                0
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "animations": []
+}

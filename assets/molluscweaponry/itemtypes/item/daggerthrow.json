@@ -1,0 +1,236 @@
+{
+  "code": "daggerthrow",
+  "class": "MolluscThrowingDagger",
+  "tags": [
+    "weapon",
+    "weapon-melee",
+    "weapon-ranged"
+  ],
+  "maxstacksize": 12,
+  "behaviors": [
+    {
+      "name": "GroundStorable",
+      "properties": {
+        "layout": "WallHalves",
+        "wallOffY": 1,
+        "ctrlKey": true,
+        "selectionBox": {
+          "x1": 0,
+          "y1": 0,
+          "z1": 0,
+          "x2": 1,
+          "y2": 0.1,
+          "z2": 1
+        },
+        "collisionBox": {
+          "x1": 0,
+          "y1": 0,
+          "z1": 0,
+          "x2": 0,
+          "y2": 0,
+          "z2": 0
+        }
+      }
+    },
+    {
+      "name": "Buffable"
+    },
+    {
+      "name": "AnimationAuthoritative"
+    }
+  ],
+  "variantgroups": [
+    {
+      "code": "metal",
+      "states": [
+        "copper",
+        "tinbronze",
+        "iron",
+        "steel"
+      ]
+    }
+  ],
+  "shape": {
+    "base": "molluscweaponry:daggerthrow_full"
+  },
+  "textures": {
+    "blade": {
+      "base": "game:block/metal/ingot/{metal}"
+    },
+    "leatherwrappedhandle": {
+      "base": "game:block/leather/poor"
+    }
+  },
+  "heldTpHitAnimation": "knifestab",
+  "attackRange": 1,
+  "attackPowerByType": {
+    "*-copper": 1.6,
+    "*-tinbronze": 1.9,
+    "*-iron": 2.2,
+    "*-steel": 2.5,
+    "*-ferrouranium": 2.6,
+    "*-damascus": 2.5
+  },
+  "toolTierByType": {
+    "*-copper": 2,
+    "*-tinbronze": 3,
+    "*-iron": 4,
+    "*-steel": 5,
+    "*-ferrouranium": 6,
+    "*-damascus": 5
+  },
+  "attributes": {
+    "heldItemPitchFollow": 1,
+    "spearEntityCodeByType": {
+      "*": "molluscweaponry:daggerthrow-{metal}"
+    },
+    "damageByType": {
+      "*-copper": 3.5,
+      "*-tinbronze": 4,
+      "*-iron": 4.6,
+      "*-steel": 5,
+      "*-ferrouranium": 5.3,
+      "*-damascus": 5
+    },
+    "damageTierByType": {
+      "*-copper": 0,
+      "*-tinbronze": 0,
+      "*-iron": 1,
+      "*-steel": 2,
+      "*-ferrouranium": 3,
+      "*-damascus": 2
+    },
+    "breakChanceOnThrowByType": {
+      "*-copper": 0.15,
+      "*-tinbronze": 0.12,
+      "*-iron": 0.1,
+      "*-steel": 0.07,
+      "*-ferrouranium": 0.05,
+      "*-damascus": 0.06
+    },
+    "rackable": true,
+    "toolrackTransform": {
+      "translation": {
+        "x": -0.1,
+        "y": 0.6,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 180,
+        "z": 1
+      },
+      "scale": 0.9
+    },
+    "groundStorageTransform": {
+      "translation": {
+        "x": 0.24,
+        "y": 0.195,
+        "z": -0.06
+      },
+      "rotation": {
+        "x": 24,
+        "y": 61,
+        "z": -87
+      },
+      "scale": 0.6
+    },
+    "antlerMountable": true,
+    "onAntlerMountTransform": {
+      "translation": {
+        "x": -0.35,
+        "y": 0.5,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": -90,
+        "z": -90
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0,
+        "z": 0.5
+      },
+      "scale": 0.6
+    }
+  },
+  "creativeinventory": {
+    "general": [
+      "*"
+    ],
+    "items": [
+      "*"
+    ],
+    "tools": [
+      "*"
+    ]
+  },
+  "guiTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -45,
+      "y": 135,
+      "z": -180
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.5,
+      "z": 0.5
+    },
+    "scale": 2
+  },
+  "fpHandTransform": {
+    "translation": {
+      "x": -0.1,
+      "y": -0.1,
+      "z": 0
+    },
+    "rotation": {
+      "x": 15,
+      "y": 15,
+      "z": 90
+    },
+    "scale": 2
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.9,
+      "y": -0.1,
+      "z": -0.55
+    },
+    "rotation": {
+      "x": -90,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 0.7
+  },
+  "groundTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0.05,
+      "z": 0
+    },
+    "rotation": {
+      "x": 90,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 3
+  }
+}

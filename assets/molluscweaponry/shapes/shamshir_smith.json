@@ -1,0 +1,410 @@
+{
+  "editor": {
+    "editorVersion": "VSMC2v0.5.0",
+    "allAngles": true,
+    "backdrops": [],
+    "attachments": []
+  },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textureSizes": {
+    "iron": [
+      16,
+      16
+    ],
+    "handle": [
+      16,
+      16
+    ],
+    "texture1": [
+      16,
+      16
+    ],
+    "texture2": [
+      16,
+      16
+    ],
+    "texture3": [
+      16,
+      16
+    ]
+  },
+  "textures": {
+    "iron": "game:block/metal/ingot/iron",
+    "handle": "game:block/wood/planks/burned/charred/narrow2",
+    "texture1": "game:block/metal/ingot/lead",
+    "texture2": "game:block/metal/ingot/leadsolder"
+  },
+  "elements": [
+    {
+      "name": "origin",
+      "from":[8.0,0.0,8.0],
+      "to":[8.0,0.0,8.0],
+      "faces": {
+        "north":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+        "east":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+        "south":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+        "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+        "up":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+        "down":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false}
+      },
+      "rotationOrigin":[8.0,0.0,8.0],
+      "uv":[0.0,0.0],
+      "children": [
+        {
+          "name": "pommel",
+          "from":[-9.1234588623046875,-0.88999998569488525,-2.0878152847290039],
+          "to":[-6.7234587669372559,1.0100000143051147,0.11218476295471191],
+          "faces": {
+            "north":{"texture": "#texture1", "uv": [2.5, 2.0, 4.5, 3.5]},
+            "east":{"texture": "#texture1", "uv": [14.0, 0.5, 16.0, 2.0]},
+            "south":{"texture": "#texture1", "uv": [13.5, 1.0, 15.5, 2.5]},
+            "west":{"texture": "#texture1", "uv": [9.5, 11.5, 11.5, 13.0]},
+            "up":{"texture": "#texture1", "uv": [1.5, 2.0, 3.5, 4.0]},
+            "down":{"texture": "#texture1", "uv": [7.5, 9.0, 9.5, 11.0]}
+          },
+          "rotationOrigin":[-7.1234583854675293,0.060000002384185791,-1.1378153562545776],
+          "rotationY": -58.0,
+          "uv":[0.0,0.0],
+          "children": [
+            {
+              "name": "hilt1",
+              "from":[8.2235555648803711,-0.0099999904632568359,-9.1126194000244141],
+              "to":[9.2235555648803711,1.8900000095367431,-4.6126194000244141],
+              "faces": {
+                "north":{"texture": "#texture1", "uv": [7.5, 9.0, 8.5, 10.5]},
+                "east":{"texture": "#texture1", "uv": [3.0, 10.5, 7.5, 12.0]},
+                "south":{"texture": "#texture1", "uv": [11.0, 1.0, 12.0, 2.5]},
+                "west":{"texture": "#texture1", "uv": [9.0, 0.5, 13.5, 2.0]},
+                "up":{"texture": "#texture1", "uv": [3.0, 9.0, 4.0, 13.5]},
+                "down":{"texture": "#texture1", "uv": [11.5, 2.5, 12.5, 7.0]}
+              },
+              "rotationOrigin":[8.2235546112060547,0.93999999761581421,-6.8626208305358887],
+              "rotationY": 63.000026702880859,
+              "uv":[0.0,0.0],
+              "children": [
+                {
+                  "name": "blademiddle1",
+                  "from":[0.89999997615814209,0.699999988079071,2.0999999046325684],
+                  "to":[16.899999976158142,1.199999988079071,3.5999999046325684],
+                  "faces": {
+                    "north":{"texture": "#iron", "uv": [0.0, 6.5, 16.0, 7.0]},
+                    "east":{"texture": "#iron", "uv": [8.5, 0.5, 10.0, 1.0]},
+                    "south":{"texture": "#iron", "uv": [0.0, 8.5, 16.0, 9.0]},
+                    "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                    "up":{"texture": "#iron", "uv": [0.0, 4.5, 16.0, 6.0]},
+                    "down":{"texture": "#iron", "uv": [0.0, 8.0, 16.0, 9.5]}
+                  },
+                  "rotationOrigin":[0.89999997615814209,0.949999988079071,2.5999999046325684],
+                  "rotationY": -5.0,
+                  "uv":[0.0,0.0],
+                  "children": [
+                    {
+                      "name": "blademiddle2",
+                      "from":[15.800000190734863,0.01,-0.699999988079071],
+                      "to":[24.800000190734863,0.51,0.800000011920929],
+                      "faces": {
+                        "north":{"texture": "#iron", "uv": [0.0, 3.5, 9.0, 4.0]},
+                        "east":{"texture": "#iron", "uv": [13.0, 3.0, 14.5, 3.5]},
+                        "south":{"texture": "#iron", "uv": [0.0, 5.5, 9.0, 6.0]},
+                        "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                        "up":{"texture": "#iron", "uv": [0.0, 7.5, 9.0, 9.0]},
+                        "down":{"texture": "#iron", "uv": [0.0, 14.0, 9.0, 15.5]}
+                      },
+                      "rotationOrigin":[10.800000190734863,0.25,0.30000001192092896],
+                      "rotationY": -7.0,
+                      "uv":[0.0,0.0],
+                      "children": [
+                        {
+                          "name": "blademiddle3",
+                          "from":[9.0,-0.01,0.0],
+                          "to":[17.0,0.49,1.5],
+                          "faces": {
+                            "north":{"texture": "#iron", "uv": [1.0, 5.5, 9.0, 6.0]},
+                            "east":{"texture": "#iron", "uv": [5.5, 8.0, 7.0, 8.5]},
+                            "south":{"texture": "#iron", "uv": [3.5, 6.5, 11.5, 7.0]},
+                            "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                            "up":{"texture": "#iron", "uv": [0.5, 11.5, 8.5, 13.0]},
+                            "down":{"texture": "#iron", "uv": [6.0, 9.0, 14.0, 10.5]}
+                          },
+                          "rotationOrigin":[9.0,0.0,0.0],
+                          "rotationY": -5.0,
+                          "uv":[0.0,0.0],
+                          "children": [
+                            {
+                              "name": "blademiddle4",
+                              "from":[7.9000000953674316,0.01,0.2],
+                              "to":[12.300000190734863,0.51,1.5],
+                              "faces": {
+                                "north":{"texture": "#iron", "uv": [4.0, 7.5, 8.0, 8.0]},
+                                "east":{"texture": "#iron", "uv": [9.5, 12.5, 10.5, 13.0], "windMode": [-1, -1, -1, -1]},
+                                "south":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                "west":{"texture": "#iron", "uv": [5.5, 7.5, 6.5, 8.0]},
+                                "up":{"texture": "#iron", "uv": [11.5, 3.5, 15.5, 4.5]},
+                                "down":{"texture": "#iron", "uv": [6.0, 14.5, 10.0, 15.5]}
+                              },
+                              "rotationOrigin":[7.9,0.25,0.2],
+                              "rotationY": -2.0,
+                              "uv":[0.0,0.0]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "blade1",
+                      "from":[0.0,0.15,-1.0],
+                      "to":[6.0,0.35,0.0],
+                      "faces": {
+                        "north":{"texture": "#iron", "uv": [2.5, 8.5, 8.5, 9.0]},
+                        "east":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                        "south":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                        "west":{"texture": "#iron", "uv": [7.5, 9.0, 8.5, 9.5]},
+                        "up":{"texture": "#iron", "uv": [1.0, 5.0, 7.0, 6.0]},
+                        "down":{"texture": "#iron", "uv": [1.0, 11.0, 7.0, 12.0]}
+                      },
+                      "rotationOrigin":[0.0,0.25,-1.0],
+                      "rotationY": -1.0,
+                      "uv":[0.0,0.0],
+                      "children": [
+                        {
+                          "name": "blade2",
+                          "from":[6.0,0.01,0.0],
+                          "to":[14.0,0.21,1.0],
+                          "faces": {
+                            "north":{"texture": "#iron", "uv": [2.5, 2.5, 10.5, 3.0]},
+                            "east":{"texture": "#iron", "uv": [3.5, 1.0, 4.5, 1.5]},
+                            "south":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                            "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                            "up":{"texture": "#iron", "uv": [2.5, 12.5, 10.5, 13.5]},
+                            "down":{"texture": "#iron", "uv": [0.5, 13.5, 8.5, 14.5]}
+                          },
+                          "rotationOrigin":[6.0,0.1,0.0],
+                          "rotationY": 0.5,
+                          "uv":[0.0,0.0],
+                          "children": [
+                            {
+                              "name": "blade3",
+                              "from":[8.0,-0.01,0.0],
+                              "to":[13.0,0.19,1.0],
+                              "faces": {
+                                "north":{"texture": "#iron", "uv": [0.5, 5.0, 5.5, 5.5]},
+                                "east":{"texture": "#iron", "uv": [2.5, 5.0, 3.5, 5.5]},
+                                "south":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                "up":{"texture": "#iron", "uv": [3.5, 7.5, 8.5, 8.5]},
+                                "down":{"texture": "#iron", "uv": [2.5, 11.0, 7.5, 12.0]}
+                              },
+                              "rotationOrigin":[8.0,0.1,0.0],
+                              "rotationY": -1.5,
+                              "uv":[0.0,0.0],
+                              "children": [
+                                {
+                                  "name": "blade4",
+                                  "from":[5.0,0.01,0.0],
+                                  "to":[11.0,0.21,1.0],
+                                  "faces": {
+                                    "north":{"texture": "#iron", "uv": [5.0, 11.0, 11.0, 11.5]},
+                                    "east":{"texture": "#iron", "uv": [2.0, 14.0, 3.0, 14.5]},
+                                    "south":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                    "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                    "up":{"texture": "#iron", "uv": [8.5, 14.5, 14.5, 15.5]},
+                                    "down":{"texture": "#iron", "uv": [3.5, 6.5, 9.5, 7.5]}
+                                  },
+                                  "rotationOrigin":[5.0,0.1,0.0],
+                                  "rotationY": -6.0,
+                                  "uv":[0.0,0.0],
+                                  "children": [
+                                    {
+                                      "name": "blade5",
+                                      "from":[6.0,-0.01,0.0],
+                                      "to":[9.0,0.19,1.0],
+                                      "faces": {
+                                        "north":{"texture": "#iron", "uv": [1.0, 3.5, 4.0, 4.0]},
+                                        "east":{"texture": "#iron", "uv": [2.0, 10.0, 3.0, 10.5]},
+                                        "south":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                        "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                        "up":{"texture": "#iron", "uv": [4.5, 1.5, 7.5, 2.5]},
+                                        "down":{"texture": "#iron", "uv": [6.5, 10.5, 9.5, 11.5]}
+                                      },
+                                      "rotationOrigin":[6.0,0.0,0.0],
+                                      "rotationY": -4.0,
+                                      "uv":[0.0,0.0],
+                                      "children": [
+                                        {
+                                          "name": "blade6",
+                                          "from":[3.0,0.01,0.0],
+                                          "to":[10.0,0.21,1.0],
+                                          "faces": {
+                                            "north":{"texture": "#iron", "uv": [6.0, 8.5, 13.0, 9.0]},
+                                            "east":{"texture": "#iron", "uv": [1.0, 11.5, 2.0, 12.0]},
+                                            "south":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                            "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                            "up":{"texture": "#iron", "uv": [1.5, 13.5, 8.5, 14.5]},
+                                            "down":{"texture": "#iron", "uv": [5.5, 4.0, 12.5, 5.0]}
+                                          },
+                                          "rotationOrigin":[3.0,0.0,0.0],
+                                          "rotationY": -2.0,
+                                          "uv":[0.0,0.0],
+                                          "children": [
+                                            {
+                                              "name": "blade7",
+                                              "from":[7.0,-0.01,0.0],
+                                              "to":[9.0,0.19,1.8],
+                                              "faces": {
+                                                "north":{"texture": "#iron", "uv": [3.5, 1.5, 5.5, 2.0]},
+                                                "east":{"texture": "#iron", "uv": [7.0, 1.0, 8.5, 1.5]},
+                                                "south":{"texture": "#iron", "uv": [2.5, 14.5, 4.5, 15.0]},
+                                                "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                                "up":{"texture": "#iron", "uv": [11.5, 4.5, 13.5, 6.0]},
+                                                "down":{"texture": "#iron", "uv": [2.0, 11.0, 4.0, 12.5]}
+                                              },
+                                              "rotationOrigin":[3.0,0.1,0.0],
+                                              "uv":[0.0,0.0],
+                                              "children": [
+                                                {
+                                                  "name": "blade8",
+                                                  "from":[2.0,0.01,0.0],
+                                                  "to":[4.0,0.21,1.6],
+                                                  "faces": {
+                                                    "north":{"texture": "#iron", "uv": [7.0, 13.0, 9.0, 13.5]},
+                                                    "east":{"texture": "#iron", "uv": [1.5, 4.5, 3.0, 5.0]},
+                                                    "south":{"texture": "#iron", "uv": [9.0, 6.0, 11.0, 6.5]},
+                                                    "west":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false, "autoUv": false, "snapUV": false},
+                                                    "up":{"texture": "#iron", "uv": [5.0, 4.0, 7.0, 5.5]},
+                                                    "down":{"texture": "#iron", "uv": [4.0, 7.0, 6.0, 8.5]}
+                                                  },
+                                                  "rotationOrigin":[2.0,0.0,0.0],
+                                                  "rotationY": -30.0,
+                                                  "uv":[0.0,0.0],
+                                                  "children": [
+                                                    {
+                                                      "name": "bladetip",
+                                                      "from":[1.5,-0.01,0.2],
+                                                      "to":[2.7,0.09,1.4],
+                                                      "faces": {
+                                                        "north":{"texture": "#iron", "uv": [9.0, 14.0, 10.0, 14.5]},
+                                                        "east":{"texture": "#iron", "uv": [2.0, 10.0, 3.0, 10.5]},
+                                                        "south":{"texture": "#iron", "uv": [14.5, 11.0, 15.5, 11.5]},
+                                                        "west":{"texture": "#iron", "uv": [6.5, 11.0, 7.5, 11.5]},
+                                                        "up":{"texture": "#iron", "uv": [6.5, 1.0, 7.5, 2.0]},
+                                                        "down":{"texture": "#iron", "uv": [14.5, 3.5, 15.5, 4.5]}
+                                                      },
+                                                      "rotationOrigin":[2.0,0.1,0.7],
+                                                      "rotationY": -45.0,
+                                                      "uv":[0.0,0.0]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "pommelcap",
+              "from":[-0.5,0.5,0.60000002384185791],
+              "to":[0.0,1.5,1.6000000238418579],
+              "faces": {
+                "north":{"texture": "#texture2", "uv": [11.0, 9.0, 11.5, 10.0]},
+                "east":{"texture": "#", "uv": [0.0, 0.0, 1.0, 1.0], "enabled": false},
+                "south":{"texture": "#texture2", "uv": [7.5, 5.5, 8.0, 6.5]},
+                "west":{"texture": "#texture2", "uv": [0.0, 13.5, 1.0, 14.5]},
+                "up":{"texture": "#texture2", "uv": [13.5, 10.0, 14.0, 11.0]},
+                "down":{"texture": "#texture2", "uv": [4.5, 13.5, 5.0, 14.5]}
+              },
+              "rotationOrigin":[0.0,1.0,1.1000000238418579],
+              "rotationX": -45.0,
+              "uv":[0.0,0.0]
+            }
+          ]
+        },
+        {
+          "name": "hilt4",
+          "from":[2.7999992370605469,-0.699999988079071,-3.7500014305114746],
+          "to":[3.4999992251396179,0.800000011920929,-2.2500014305114746],
+          "faces": {
+            "north":{"texture": "#texture1", "uv": [7.5, 9.0, 8.0, 10.5]},
+            "east":{"texture": "#texture1", "uv": [3.0, 10.5, 4.5, 12.0]},
+            "south":{"texture": "#texture1", "uv": [11.0, 1.0, 11.5, 2.5]},
+            "west":{"texture": "#texture1", "uv": [9.0, 0.5, 10.5, 2.0]},
+            "up":{"texture": "#texture1", "uv": [3.0, 9.0, 3.5, 10.5]},
+            "down":{"texture": "#texture1", "uv": [11.5, 2.5, 12.0, 4.0]}
+          },
+          "rotationOrigin":[2.7999987602233887,0.25,-1.5000002384185791],
+          "rotationY": -0.99999970197677612,
+          "uv":[0.0,0.0],
+          "children": [
+            {
+              "name": "hilt2",
+              "from":[-0.22614765167236328,0.0,-1.4962806701660156],
+              "to":[0.47385233640670776,1.5,0.003719329833984375],
+              "faces": {
+                "north":{"texture": "#texture1", "uv": [7.5, 9.0, 8.0, 10.5]},
+                "east":{"texture": "#texture1", "uv": [3.0, 10.5, 4.5, 12.0]},
+                "south":{"texture": "#texture1", "uv": [11.0, 1.0, 11.5, 2.5]},
+                "west":{"texture": "#texture1", "uv": [9.0, 0.5, 10.5, 2.0]},
+                "up":{"texture": "#texture1", "uv": [3.0, 9.0, 3.5, 10.5]},
+                "down":{"texture": "#texture1", "uv": [11.5, 2.5, 12.0, 4.0]}
+              },
+              "rotationOrigin":[-0.22614794969558716,0.949999988079071,0.75371938943862915],
+              "rotationY": -16.000001907348633,
+              "uv":[0.0,0.0],
+              "children": [
+                {
+                  "name": "hilt3",
+                  "from":[-0.071361266076564789,0.10000002384185791,-1.4017512798309326],
+                  "to":[0.52863875776529312,1.3999999761581421,-0.0017513036727905273],
+                  "faces": {
+                    "north":{"texture": "#texture1", "uv": [7.5, 9.0, 8.0, 10.0]},
+                    "east":{"texture": "#texture1", "uv": [3.0, 10.5, 4.0, 11.5]},
+                    "south":{"texture": "#texture1", "uv": [11.0, 1.0, 11.5, 2.0]},
+                    "west":{"texture": "#texture1", "uv": [9.0, 0.5, 10.0, 1.5]},
+                    "up":{"texture": "#texture1", "uv": [3.0, 9.0, 3.5, 10.0]},
+                    "down":{"texture": "#texture1", "uv": [11.5, 2.5, 12.0, 3.5]}
+                  },
+                  "rotationOrigin":[-0.0713614821434021,1.0499999523162842,0.84824913740158081],
+                  "rotationY": -6.9999966621398926,
+                  "uv":[0.0,0.0],
+                  "children": [
+                    {
+                      "name": "hilt5",
+                      "from":[-0.40000000596046448,0.10000000149011612,-1.3999999761581421],
+                      "to":[0.20000001788139343,1.200000025331974,0.0],
+                      "faces": {
+                        "north":{"texture": "#texture1", "uv": [7.5, 9.0, 8.0, 10.0]},
+                        "east":{"texture": "#texture1", "uv": [3.0, 10.5, 4.0, 11.5]},
+                        "south":{"texture": "#texture1", "uv": [11.0, 1.0, 11.5, 2.0]},
+                        "west":{"texture": "#texture1", "uv": [9.0, 0.5, 10.0, 1.5]},
+                        "up":{"texture": "#texture1", "uv": [3.0, 9.0, 3.5, 10.0]},
+                        "down":{"texture": "#texture1", "uv": [11.5, 2.5, 12.0, 3.5]}
+                      },
+                      "rotationOrigin":[-0.40000018216755961,1.0499999299645424,0.85000054857152918],
+                      "rotationY": -25.0,
+                      "uv":[0.0,0.0],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "animations": []
+}
