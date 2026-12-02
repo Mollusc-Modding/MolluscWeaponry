@@ -2,7 +2,7 @@
   "type": "code",
   "modid": "molluscweaponry",
   "name": "Mollusc Weaponry",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Smithable medieval weapons, throwing daggers and a deeper quenching system. With Mollusc Metallurgy installed, every weapon can also be forged from ferrouranium and damascus.",
   "authors": ["Mollusc Modding"],
   "side": "Universal",

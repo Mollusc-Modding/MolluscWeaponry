@@ -197,12 +197,11 @@
     },
     "scale": 2
   },
-  "tpHandTransform": {
-    "translation": {
-      "x": -0.8,
-      "y": -0.45,
-      "z": -0.05
-    },
+  tpHandTransform: {
+    translation: { x: -1.1, y: -0.45, z: -0.05 },
+    rotation: { x: 90, y: 0, z: 0 },
+    scale: 0.85
+  },
     "rotation": {
       "x": 90,
       "y": 0,
