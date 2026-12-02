@@ -69,7 +69,7 @@
       }
     }
   },
-  "heldTpHitAnimation": "axechop",
+  "heldTpHitAnimation": "2hand-swing-hammer",
   "attackRange": 3,
   "attackPowerByType": {
     "*-copper-reinforced": 5.6,

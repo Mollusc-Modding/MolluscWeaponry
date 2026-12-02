@@ -69,7 +69,7 @@
       }
     }
   },
-  "heldTpHitAnimation": "spearhit",
+  "heldTpHitAnimation": "2hand-poke",
   "attackRange": 3.5,
   "attackPowerByType": {
     "*-copper-reinforced": 5.5,
