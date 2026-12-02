@@ -33,7 +33,7 @@
       "blackbronze": { "base": "game:block/metal/ingot/{metal}" }
     }
   },
-  "heldTpHitAnimation": "spearhit",
+  "heldTpHitAnimation": "2hand-poke",
   "attackRange": 3.5,
   "attackPowerByType": {
     "*-copper-reinforced": 4.5,

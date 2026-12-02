@@ -69,7 +69,7 @@
       }
     }
   },
-  "heldTpHitAnimation": "falx",
+  "heldTpHitAnimation": "2hand-swing-sword",
   "attackRange": 2.7,
   "attackPowerByType": {
     "*-copper-reinforced": 5.4,

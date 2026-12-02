@@ -36,7 +36,7 @@
       "metal": { "base": "game:block/metal/ingot/{metal}" }
     }
   },
-  "heldTpHitAnimation": "falx",
+  "heldTpHitAnimation": "2hand-swing-sword",
   "attackRange": 2.5,
   "attackPowerByType": {
     "*-copper-reinforced": 5.5,
