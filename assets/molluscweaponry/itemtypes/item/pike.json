@@ -201,12 +201,5 @@
     translation: { x: -6.35, y: -0.35, z: -1.1 },
     rotation: { x: -90, y: 0, z: 0 },
     scale: 0.75
-  },
-    "rotation": {
-      "x": -90,
-      "y": 0,
-      "z": 0
-    },
-    "scale": 0.75
   }
 }
