@@ -13,6 +13,6 @@ Download the latest release `.zip` and drop it into your `VintagestoryData/Mods`
 
 ## Project layout
 
-- `src/` – C# source (blowgun, dagger bag, throwing, thrown daggers, quench tuning)
+- `src/` – C# source (blowgun, bandolier, throwing, thrown daggers, quench tuning)
 - `assets/` – item, recipe, texture and language assets
 - `modinfo.json` – mod metadata

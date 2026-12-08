@@ -32,7 +32,10 @@
       "states": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     }
@@ -57,7 +60,7 @@
         }
       }
     ],
-    "@weaponhead-.*-(iron|steel|ferrouranium|damascus)": [
+    "@weaponhead-.*-(iron|meteoriciron|steel|ferrouranium|damascus)": [
       {
         "name": "Quenchable"
       }

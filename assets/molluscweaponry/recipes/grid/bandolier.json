@@ -1,0 +1,56 @@
+// Bandolier recipes.
+// Letters the bandolier reads back after crafting (see ItemBandolier.OnCreatedByCrafting) to
+// set the look of the crafted bandolier - change the leather colour / nail metal to customise:
+//   M = main leather        -> "leather" texture (strap and pouches)
+//   I = interior leather    -> "interiorleather" texture (lining)
+//   W = wrap leather        -> "leatherwrappedhandle" texture (dagger grips)
+//   N = nails and strips    -> "blade" texture (dagger blades, buckle)
+// Any other letter is a plain ingredient and does not change the look.
+// IMPORTANT: the code reads the letters from "lookLayout" in itemtypes/item/bandolier.json
+// (the server drops recipe patterns after loading). Keep each lookLayout identical to the
+// ingredientPattern of that tier's recipe below.
+[
+  {
+    // Crude:  _ | _ | 2 rope
+    //         _ | pelt | _
+    //    2 rope | _ | _
+    "ingredientPattern": "__R,_P_,R__",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "R": { "type": "item", "code": "game:rope", "quantity": 2 },
+      "P": { "type": "item", "code": "game:hide-pelt-*", "name": "size", "allowedVariants": ["small", "medium", "large", "huge"] }
+    },
+    "output": { "type": "item", "code": "molluscweaponry:bandolier-crude", "quantity": 1 }
+  },
+  {
+    // Normal: _ | grip leather (L3) | _
+    //         lining leather (L1) | 2 nails and strips | main leather (L2)
+    //         _ | grip leather (L3) | _
+    "ingredientPattern": "_W_,INM,_W_",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "W": { "type": "item", "code": "game:leather-normal-*" },
+      "I": { "type": "item", "code": "game:leather-normal-*" },
+      "M": { "type": "item", "code": "game:leather-normal-*" },
+      "N": { "type": "item", "code": "game:metalnailsandstrips-*", "quantity": 2 }
+    },
+    "output": { "type": "item", "code": "molluscweaponry:bandolier-basic", "quantity": 1 }
+  },
+  {
+    // Sturdy: grip leather (L2) | sturdy leather | grip leather (L2)
+    //         lining leather (L1) | 4 nails and strips | lining leather (L1)
+    //         grip leather (L2) | sturdy leather | grip leather (L2)
+    "ingredientPattern": "WSW,INI,WSW",
+    "width": 3,
+    "height": 3,
+    "ingredients": {
+      "W": { "type": "item", "code": "game:leather-normal-*" },
+      "I": { "type": "item", "code": "game:leather-normal-*" },
+      "S": { "type": "item", "code": "game:leather-sturdy-plain" },
+      "N": { "type": "item", "code": "game:metalnailsandstrips-*", "quantity": 4 }
+    },
+    "output": { "type": "item", "code": "molluscweaponry:bandolier-sturdy", "quantity": 1 }
+  }
+]

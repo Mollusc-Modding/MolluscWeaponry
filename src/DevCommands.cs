@@ -117,7 +117,7 @@ namespace MolluscWeaponry
             if (System.Array.IndexOf(PlainWeapons, path) >= 0) return true;
 
             string[] parts = path.Split('-');
-            if (parts[0] == "weaponhead" || parts[0] == "daggerbag") return false;
+            if (parts[0] == "weaponhead" || parts[0] == "bandolier") return false;
             if (parts.Length == 2) return parts[1] == "copper";
             if (parts.Length == 3) return parts[1] == "copper" && parts[2] == "wood";
             return false;

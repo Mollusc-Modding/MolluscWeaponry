@@ -4,7 +4,7 @@
 // Throwing daggers have no durability. Each hand throw has a small chance to break the dagger on
 // impact ("breakChanceOnThrow", same mechanism as vanilla arrows' breakChanceOnImpact).
 //
-// With a dagger bandolier worn in the emblem slot (see DaggerBag.cs), daggers held in the hand:
+// With a dagger bandolier worn in the emblem slot (see Bandolier.cs), daggers held in the hand:
 //   - use the bandolier's draw time, throw speed and spread instead of their own;
 //   - ignore the running/jumping aim penalties while aiming;
 //   - are replaced in the hand from the bandolier right after each throw.
@@ -160,7 +160,7 @@ namespace MolluscWeaponry
             base.OnHeldInteractStart(slot, byEntity, blockSel, entitySel, firstEvent, ref handling);
             if (handling == EnumHandHandling.PreventDefault) return;
 
-            bool bandolier = ItemDaggerBag.FindWorn(byEntity) != null;
+            bool bandolier = ItemBandolier.FindWorn(byEntity) != null;
             DaggerThrow.StartAim(byEntity, bandolier ? DaggerThrow.MovementImmuneBonus : 0f);
             handling = EnumHandHandling.PreventDefault;
         }
@@ -178,8 +178,8 @@ namespace MolluscWeaponry
 
         public override void OnHeldInteractStop(float secondsUsed, ItemSlot slot, EntityAgent byEntity, BlockSelection blockSel, EntitySelection entitySel)
         {
-            ItemSlot bandolierSlot = ItemDaggerBag.FindWorn(byEntity);
-            ItemDaggerBag bandolier = bandolierSlot == null ? null : (ItemDaggerBag)bandolierSlot.Itemstack.Collectible;
+            ItemSlot bandolierSlot = ItemBandolier.FindWorn(byEntity);
+            ItemBandolier bandolier = bandolierSlot == null ? null : (ItemBandolier)bandolierSlot.Itemstack.Collectible;
 
             float minCharge = bandolier != null ? bandolier.MinCharge
                 : (Attributes == null ? DaggerThrow.BaseMinCharge : Attributes["minChargeSeconds"].AsFloat(DaggerThrow.BaseMinCharge));
