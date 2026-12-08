@@ -1,13 +1,10 @@
 {
-  "code": "daggerbag",
-  "class": "MolluscDaggerBag",
+  "code": "bandolier",
+  "class": "MolluscBandolier",
   "storageFlags": 128,
   "behaviors": [
     {
       "name": "Wearable"
-    },
-    {
-      "name": "AnimationAuthoritative"
     }
   ],
   "variantgroups": [
@@ -77,7 +74,10 @@
       "wearByMetal": {
         "copper": 1,
         "tinbronze": 2,
+        "bismuthbronze": 2,
+        "blackbronze": 2,
         "iron": 3,
+        "meteoriciron": 3,
         "steel": 4,
         "damascus": 4,
         "ferrouranium": 5,
@@ -85,6 +85,13 @@
       }
     },
     "*-basic": {
+      "lookLayout": "_W_,INM,_W_",
+      "lookTextures": {
+        "leather": "game:block/cloth/leather/normal",
+        "interiorleather": "game:block/cloth/leather/smallstiches",
+        "leatherwrappedhandle": "game:block/leather/poor",
+        "blade": "game:block/metal/ingot/iron"
+      },
       "capacity": 6,
       "minChargeSeconds": 0.25,
       "throwSpeedMul": 1.2,
@@ -93,7 +100,10 @@
       "wearByMetal": {
         "copper": 1,
         "tinbronze": 2,
+        "bismuthbronze": 2,
+        "blackbronze": 2,
         "iron": 3,
+        "meteoriciron": 3,
         "steel": 4,
         "damascus": 4,
         "ferrouranium": 5,
@@ -101,6 +111,13 @@
       }
     },
     "*-sturdy": {
+      "lookLayout": "WSW,INI,WSW",
+      "lookTextures": {
+        "leather": "game:block/leather/black",
+        "interiorleather": "game:block/leather/red",
+        "leatherwrappedhandle": "game:block/leather/poor",
+        "blade": "game:block/metal/ingot/iron"
+      },
       "capacity": 10,
       "minChargeSeconds": 0.2,
       "throwSpeedMul": 1.3,
@@ -109,7 +126,10 @@
       "wearByMetal": {
         "copper": 1,
         "tinbronze": 2,
+        "bismuthbronze": 2,
+        "blackbronze": 2,
         "iron": 3,
+        "meteoriciron": 3,
         "steel": 4,
         "damascus": 4,
         "ferrouranium": 5,

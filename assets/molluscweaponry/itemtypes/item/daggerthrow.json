@@ -45,7 +45,10 @@
       "states": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     }
@@ -64,17 +67,23 @@
   "heldTpHitAnimation": "knifestab",
   "attackRange": 1,
   "attackPowerByType": {
-    "*-copper": 1.6,
-    "*-tinbronze": 1.9,
-    "*-iron": 2.2,
-    "*-steel": 2.5,
-    "*-ferrouranium": 2.6,
-    "*-damascus": 2.5
+    "*-copper": 2.4,
+    "*-tinbronze": 2.9,
+    "*-bismuthbronze": 2.9,
+    "*-blackbronze": 3.1,
+    "*-iron": 3.5,
+    "*-meteoriciron": 4,
+    "*-steel": 4.2,
+    "*-ferrouranium": 4.4,
+    "*-damascus": 4.2
   },
   "toolTierByType": {
     "*-copper": 2,
     "*-tinbronze": 3,
+    "*-bismuthbronze": 3,
+    "*-blackbronze": 3,
     "*-iron": 4,
+    "*-meteoriciron": 4,
     "*-steel": 5,
     "*-ferrouranium": 6,
     "*-damascus": 5
@@ -87,7 +96,10 @@
     "damageByType": {
       "*-copper": 3.5,
       "*-tinbronze": 4,
+      "*-bismuthbronze": 4,
+      "*-blackbronze": 4.2,
       "*-iron": 4.6,
+      "*-meteoriciron": 5.1,
       "*-steel": 5,
       "*-ferrouranium": 5.3,
       "*-damascus": 5
@@ -95,7 +107,10 @@
     "damageTierByType": {
       "*-copper": 0,
       "*-tinbronze": 0,
+      "*-bismuthbronze": 0,
+      "*-blackbronze": 0,
       "*-iron": 1,
+      "*-meteoriciron": 1,
       "*-steel": 2,
       "*-ferrouranium": 3,
       "*-damascus": 2
@@ -103,7 +118,10 @@
     "breakChanceOnThrowByType": {
       "*-copper": 0.15,
       "*-tinbronze": 0.12,
+      "*-bismuthbronze": 0.11,
+      "*-blackbronze": 0.12,
       "*-iron": 0.1,
+      "*-meteoriciron": 0.09,
       "*-steel": 0.07,
       "*-ferrouranium": 0.05,
       "*-damascus": 0.06

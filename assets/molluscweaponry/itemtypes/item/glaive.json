@@ -16,7 +16,7 @@
     { "name": "MolluscUnstable" }
   ],
   "variantgroups": [
-    { "code": "metal", "states": ["copper", "tinbronze", "iron", "steel"] },
+    { "code": "metal", "states": ["copper", "tinbronze", "bismuthbronze", "blackbronze", "iron", "meteoriciron", "steel"] },
     { "code": "handle", "states": ["wood", "reinforced"] }
   ],
   "shape": {
@@ -34,31 +34,43 @@
     }
   },
   "heldTpHitAnimation": "2hand-poke",
-  "attackRange": 3.5,
+  "attackRange": 4.5,
   "attackPowerByType": {
-    "*-copper-reinforced": 4.5,
-    "*-tinbronze-reinforced": 5.5,
-    "*-iron-reinforced": 6.5,
-    "*-steel-reinforced": 7.6,
-    "*-ferrouranium-reinforced": 7.6,
-    "*-damascus-reinforced": 7.6,
-    "*-copper-*": 4.0,
-    "*-tinbronze-*": 5.0,
-    "*-iron-*": 6.0,
-    "*-steel-*": 7.1,
-    "*-ferrouranium-*": 7.1,
-    "*-damascus-*": 7.1
+    "*-copper-reinforced": 3.1,
+    "*-tinbronze-reinforced": 3.9,
+    "*-bismuthbronze-reinforced": 3.9,
+    "*-blackbronze-reinforced": 4.1,
+    "*-iron-reinforced": 5.1,
+    "*-meteoriciron-reinforced": 5.6,
+    "*-steel-reinforced": 6.5,
+    "*-ferrouranium-reinforced": 6.7,
+    "*-damascus-reinforced": 6.5,
+    "*-copper-*": 2.7,
+    "*-tinbronze-*": 3.5,
+    "*-bismuthbronze-*": 3.5,
+    "*-blackbronze-*": 3.7,
+    "*-iron-*": 4.5,
+    "*-meteoriciron-*": 5,
+    "*-steel-*": 5.9,
+    "*-ferrouranium-*": 6.1,
+    "*-damascus-*": 5.9
   },
   "durabilityByType": {
     "*-copper-reinforced": 400,
     "*-tinbronze-reinforced": 565,
+    "*-bismuthbronze-reinforced": 622,
+    "*-blackbronze-reinforced": 565,
     "*-iron-reinforced": 1000,
+    "*-meteoriciron-reinforced": 1100,
     "*-steel-reinforced": 1750,
     "*-ferrouranium-reinforced": 2000,
     "*-damascus-reinforced": 2000,
     "*-copper-*": 320,
     "*-tinbronze-*": 450,
+    "*-bismuthbronze-*": 495,
+    "*-blackbronze-*": 450,
     "*-iron-*": 800,
+    "*-meteoriciron-*": 880,
     "*-steel-*": 1400,
     "*-ferrouranium-*": 1600,
     "*-damascus-*": 1600
@@ -66,7 +78,10 @@
   "toolTierByType": {
     "*-copper-*": 2,
     "*-tinbronze-*": 3,
+    "*-bismuthbronze-*": 3,
+    "*-blackbronze-*": 3,
     "*-iron-*": 4,
+    "*-meteoriciron-*": 4,
     "*-steel-*": 5,
     "*-ferrouranium-*": 5,
     "*-damascus-*": 5

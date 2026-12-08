@@ -34,7 +34,7 @@ namespace MolluscWeaponry
             base.Start(api);
             api.RegisterCollectibleBehaviorClass("MolluscQuenchTuning", typeof(CollectibleBehaviorQuenchTuning));
             api.RegisterCollectibleBehaviorClass("MolluscUnstable", typeof(CollectibleBehaviorUnstable));
-            api.RegisterItemClass("MolluscDaggerBag", typeof(ItemDaggerBag));
+            api.RegisterItemClass("MolluscBandolier", typeof(ItemBandolier));
             api.RegisterItemClass("MolluscThrowingDagger", typeof(ItemThrowingDagger));
             api.RegisterItemClass("MolluscBlowgun", typeof(ItemBlowgun));
             api.RegisterEntity("MolluscThrownDagger", typeof(EntityThrownDagger));

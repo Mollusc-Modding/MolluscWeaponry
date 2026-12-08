@@ -7,7 +7,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -54,7 +57,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -101,7 +107,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -139,7 +148,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -180,19 +192,15 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
     "name": "shamshirhead",
     "pattern": [
-      [
-        "___________#####",
-        "______#########_",
-        "_###########____",
-        "#########_______",
-        "####____________"
-      ],
       [
         "___________#####",
         "______#########_",
@@ -221,23 +229,24 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
     "name": "spathahead",
     "pattern": [
       [
-        "__###___________",
+        "__#_____________",
         "################",
         "################",
-        "################",
-        "__###___________"
+        "__#_____________"
       ],
       [
         "________________",
-        "___#############",
-        "___#############",
+        "___########_____",
         "________________",
         "________________"
       ]
@@ -255,7 +264,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -265,15 +277,7 @@
         "____##########",
         "__############",
         "##############",
-        "##############",
         "#####_________"
-      ],
-      [
-        "______________",
-        "____##########",
-        "____##########",
-        "###___________",
-        "______________"
       ]
     ],
     "output": {
@@ -289,7 +293,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -336,7 +343,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -383,7 +393,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -392,16 +405,9 @@
       [
         "_______#######__",
         "_____##########_",
-        "###########__###",
-        "##########____##",
-        "_____________##_"
-      ],
-      [
-        "________#####___",
-        "______#########_",
-        "##########___##_",
-        "#########_____#_",
-        "________________"
+        "##########___###",
+        "#########_____##",
+        "_____________#__"
       ]
     ],
     "output": {
@@ -417,7 +423,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -447,7 +456,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -455,11 +467,9 @@
     "pattern": [
       [
         "___#____________",
-        "___#____________",
         "__#############_",
-        "_###############",
+        "_##############_",
         "__#############_",
-        "___#____________",
         "___#____________"
       ]
     ],
@@ -476,7 +486,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -510,7 +523,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -518,7 +534,7 @@
     "pattern": [
       [
         "__________####__",
-        "_#############__",
+        "__############__",
         "_##############_",
         "_###########____",
         "_#______________"
@@ -537,7 +553,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -575,7 +594,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -589,6 +611,15 @@
         "##_#########",
         "____###_____",
         "_____#______"
+      ],
+      [
+        "____________",
+        "____###_____",
+        "___#########",
+        "____########",
+        "___#########",
+        "____###_____",
+        "____________"
       ]
     ],
     "output": {
@@ -604,7 +635,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -631,7 +665,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -665,7 +702,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -680,9 +720,9 @@
       ],
       [
         "_________",
+        "___###___",
         "__#####__",
-        "_#######_",
-        "__#####__",
+        "___###___",
         "_________"
       ]
     ],
@@ -699,7 +739,10 @@
       "allowedVariants": [
         "copper",
         "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
         "iron",
+        "meteoriciron",
         "steel"
       ]
     },
@@ -711,6 +754,13 @@
         "##########_#",
         "###########_",
         "##########__"
+      ],
+      [
+        "_________##_",
+        "__________#_",
+        "#########___",
+        "#########___",
+        "#########___"
       ]
     ],
     "output": {
