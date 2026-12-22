@@ -15,6 +15,7 @@
       ]
     },
     "name": "bardichehead",
+    "code": "bardichehead-{metal}",
     "pattern": [
       [
         "__######____",
@@ -65,6 +66,7 @@
       ]
     },
     "name": "claymorehead",
+    "code": "claymorehead-{metal}",
     "pattern": [
       [
         "____##__________",
@@ -115,6 +117,7 @@
       ]
     },
     "name": "glaivehead",
+    "code": "glaivehead-{metal}",
     "pattern": [
       [
         "________########",
@@ -156,6 +159,7 @@
       ]
     },
     "name": "greatfalxhead",
+    "code": "greatfalxhead-{metal}",
     "pattern": [
       [
         "__________######",
@@ -200,6 +204,7 @@
       ]
     },
     "name": "shamshirhead",
+    "code": "shamshirhead-{metal}",
     "pattern": [
       [
         "___________#####",
@@ -237,6 +242,7 @@
       ]
     },
     "name": "spathahead",
+    "code": "spathahead-{metal}",
     "pattern": [
       [
         "__#_____________",
@@ -272,6 +278,7 @@
       ]
     },
     "name": "warcleaverhead",
+    "code": "warcleaverhead-{metal}",
     "pattern": [
       [
         "____##########",
@@ -301,6 +308,7 @@
       ]
     },
     "name": "warhammerhead",
+    "code": "warhammerhead-{metal}",
     "pattern": [
       [
         "######__",
@@ -351,6 +359,7 @@
       ]
     },
     "name": "zweihnderhead",
+    "code": "zweihnderhead-{metal}",
     "pattern": [
       [
         "___##____#______",
@@ -401,6 +410,7 @@
       ]
     },
     "name": "khopeshhead",
+    "code": "khopeshhead-{metal}",
     "pattern": [
       [
         "_______#######__",
@@ -431,6 +441,7 @@
       ]
     },
     "name": "daggerthrowhead",
+    "code": "daggerthrowhead-{metal}",
     "pattern": [
       [
         "##########__",
@@ -464,6 +475,7 @@
       ]
     },
     "name": "armingswordhead",
+    "code": "armingswordhead-{metal}",
     "pattern": [
       [
         "___#____________",
@@ -494,6 +506,7 @@
       ]
     },
     "name": "bastardswordhead",
+    "code": "bastardswordhead-{metal}",
     "pattern": [
       [
         "___#____________",
@@ -531,6 +544,7 @@
       ]
     },
     "name": "falcatahead",
+    "code": "falcatahead-{metal}",
     "pattern": [
       [
         "__________####__",
@@ -561,6 +575,7 @@
       ]
     },
     "name": "daneaxehead",
+    "code": "daneaxehead-{metal}",
     "pattern": [
       [
         "_____######_",
@@ -602,6 +617,7 @@
       ]
     },
     "name": "halberdhead",
+    "code": "halberdhead-{metal}",
     "pattern": [
       [
         "_____#______",
@@ -643,6 +659,7 @@
       ]
     },
     "name": "pikehead",
+    "code": "pikehead-{metal}",
     "pattern": [
       [
         "_____##_______",
@@ -673,6 +690,7 @@
       ]
     },
     "name": "poleaxehead",
+    "code": "poleaxehead-{metal}",
     "pattern": [
       [
         "__####_____",
@@ -710,6 +728,7 @@
       ]
     },
     "name": "shishparhead",
+    "code": "shishparhead-{metal}",
     "pattern": [
       [
         "__#_#_#__",
@@ -747,6 +766,7 @@
       ]
     },
     "name": "billhookhead",
+    "code": "billhookhead-{metal}",
     "pattern": [
       [
         "_________###",

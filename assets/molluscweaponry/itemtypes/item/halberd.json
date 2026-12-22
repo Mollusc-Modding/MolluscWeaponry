@@ -1,6 +1,7 @@
 {
   "code": "halberd",
   "class": "Item",
+  "damagedby": ["blockbreaking", "attacking"],
   "behaviors": [
     {
       "name": "GroundStorable",

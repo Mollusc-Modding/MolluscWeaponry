@@ -1,6 +1,7 @@
 {
   "code": "glaive",
   "class": "Item",
+  "damagedby": ["blockbreaking", "attacking"],
   "behaviors": [
     {
       "name": "GroundStorable",
