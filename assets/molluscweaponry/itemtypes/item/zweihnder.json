@@ -1,6 +1,7 @@
 {
   "code": "zweihnder",
   "class": "Item",
+  "damagedby": ["blockbreaking", "attacking"],
   "behaviors": [
     {
       "name": "GroundStorable",

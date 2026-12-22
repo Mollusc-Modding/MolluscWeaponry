@@ -1,6 +1,7 @@
 {
   "code": "armingsword",
   "class": "Item",
+  "damagedby": ["blockbreaking", "attacking"],
   "behaviors": [
     {
       "name": "GroundStorable",

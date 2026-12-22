@@ -1,6 +1,7 @@
 {
   "code": "warcleaver",
   "class": "Item",
+  "damagedby": ["blockbreaking", "attacking"],
   "behaviors": [
     {
       "name": "GroundStorable",
